@@ -1,0 +1,2754 @@
+{
+  "tables": [
+    {
+      "band": "top",
+      "title": "Largest Islands by Area (km²)",
+      "source": "List of islands by area",
+      "rows": [
+        [
+          "Greenland",
+          "2,108,459"
+        ],
+        [
+          "New Guinea",
+          "773,751"
+        ],
+        [
+          "Borneo",
+          "723,154"
+        ],
+        [
+          "Madagascar",
+          "592,521"
+        ],
+        [
+          "Baffin Island",
+          "507,205"
+        ],
+        [
+          "Sumatra",
+          "428,134"
+        ],
+        [
+          "Honshu",
+          "228,296"
+        ],
+        [
+          "Victoria Island",
+          "219,191"
+        ],
+        [
+          "Great Britain",
+          "218,635"
+        ],
+        [
+          "Ellesmere Island",
+          "197,790"
+        ],
+        [
+          "Sulawesi",
+          "169,981"
+        ],
+        [
+          "South Island (NZ)",
+          "150,683"
+        ],
+        [
+          "Java",
+          "127,467"
+        ],
+        [
+          "North Island (NZ)",
+          "114,573"
+        ],
+        [
+          "Newfoundland",
+          "108,878"
+        ],
+        [
+          "Cuba",
+          "105,468"
+        ],
+        [
+          "Luzon",
+          "104,835"
+        ],
+        [
+          "Iceland",
+          "100,261"
+        ],
+        [
+          "Mindanao",
+          "94,469"
+        ],
+        [
+          "Ireland",
+          "83,721"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Largest Lakes by Area (km²)",
+      "source": "List of lakes by area",
+      "rows": [
+        [
+          "Caspian Sea",
+          "389,000"
+        ],
+        [
+          "Lake Superior",
+          "82,100"
+        ],
+        [
+          "Lake Victoria",
+          "59,940"
+        ],
+        [
+          "Lake Huron",
+          "59,570"
+        ],
+        [
+          "Lake Michigan",
+          "57,800"
+        ],
+        [
+          "Lake Tanganyika",
+          "32,900"
+        ],
+        [
+          "Lake Baikal",
+          "31,722"
+        ],
+        [
+          "Great Bear Lake",
+          "31,153"
+        ],
+        [
+          "Lake Malawi",
+          "29,600"
+        ],
+        [
+          "Great Slave Lake",
+          "27,200"
+        ],
+        [
+          "Lake Erie",
+          "25,667"
+        ],
+        [
+          "Lake Winnipeg",
+          "24,514"
+        ],
+        [
+          "Lake Ontario",
+          "19,011"
+        ],
+        [
+          "Lake Ladoga",
+          "17,700"
+        ],
+        [
+          "Lake Balkhash",
+          "16,400"
+        ],
+        [
+          "Vostok",
+          "12,500"
+        ],
+        [
+          "Lake Onega",
+          "9,700"
+        ],
+        [
+          "Lake Titicaca",
+          "8,372"
+        ],
+        [
+          "Lake Nicaragua",
+          "8,264"
+        ],
+        [
+          "Lake Athabasca",
+          "7,850"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Longest Rivers (km)",
+      "source": "List of river systems by length",
+      "rows": [
+        [
+          "Nile",
+          "6,650"
+        ],
+        [
+          "Amazon",
+          "6,400"
+        ],
+        [
+          "Yangtze",
+          "6,300"
+        ],
+        [
+          "Mississippi–Missouri",
+          "6,275"
+        ],
+        [
+          "Yenisei",
+          "5,539"
+        ],
+        [
+          "Yellow River",
+          "5,464"
+        ],
+        [
+          "Ob–Irtysh",
+          "5,410"
+        ],
+        [
+          "Paraná",
+          "4,880"
+        ],
+        [
+          "Congo",
+          "4,700"
+        ],
+        [
+          "Amur",
+          "4,444"
+        ],
+        [
+          "Lena",
+          "4,400"
+        ],
+        [
+          "Mekong",
+          "4,350"
+        ],
+        [
+          "Mackenzie",
+          "4,241"
+        ],
+        [
+          "Niger",
+          "4,200"
+        ],
+        [
+          "Brahmaputra",
+          "3,969"
+        ],
+        [
+          "Murray–Darling",
+          "3,672"
+        ],
+        [
+          "Tocantins–Araguaia",
+          "3,650"
+        ],
+        [
+          "Volga",
+          "3,645"
+        ],
+        [
+          "Shatt al-Arab",
+          "3,596"
+        ],
+        [
+          "Madeira",
+          "3,380"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Highest Mountains (m)",
+      "source": "List of highest mountains on Earth †",
+      "rows": [
+        [
+          "Mount Everest",
+          "8,849"
+        ],
+        [
+          "K2",
+          "8,611"
+        ],
+        [
+          "Kangchenjunga",
+          "8,586"
+        ],
+        [
+          "Lhotse",
+          "8,516"
+        ],
+        [
+          "Makalu",
+          "8,485"
+        ],
+        [
+          "Cho Oyu",
+          "8,188"
+        ],
+        [
+          "Dhaulagiri I",
+          "8,167"
+        ],
+        [
+          "Manaslu",
+          "8,163"
+        ],
+        [
+          "Nanga Parbat",
+          "8,126"
+        ],
+        [
+          "Annapurna I",
+          "8,091"
+        ],
+        [
+          "Gasherbrum I†",
+          "8,080"
+        ],
+        [
+          "Broad Peak†",
+          "8,051"
+        ],
+        [
+          "Gasherbrum II†",
+          "8,035"
+        ],
+        [
+          "Shishapangma†",
+          "8,027"
+        ],
+        [
+          "Gyachung Kang†",
+          "7,952"
+        ],
+        [
+          "Gasherbrum III†",
+          "7,946"
+        ],
+        [
+          "Annapurna II†",
+          "7,937"
+        ],
+        [
+          "Gasherbrum IV†",
+          "7,932"
+        ],
+        [
+          "Himalchuli†",
+          "7,893"
+        ],
+        [
+          "Distaghil Sar†",
+          "7,884"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Largest Deserts (km²)",
+      "source": "List of deserts by area",
+      "rows": [
+        [
+          "Antarctic",
+          "14,200,000"
+        ],
+        [
+          "Arctic",
+          "13,900,000"
+        ],
+        [
+          "Sahara",
+          "9,200,000"
+        ],
+        [
+          "Arabian",
+          "2,330,000"
+        ],
+        [
+          "Great Australian",
+          "1,371,000"
+        ],
+        [
+          "Gobi",
+          "1,295,000"
+        ],
+        [
+          "Kalahari",
+          "900,000"
+        ],
+        [
+          "Patagonian",
+          "673,000"
+        ],
+        [
+          "Syrian",
+          "500,000"
+        ],
+        [
+          "Great Basin",
+          "492,000"
+        ],
+        [
+          "Chihuahuan",
+          "450,000"
+        ],
+        [
+          "Karakum",
+          "350,000"
+        ],
+        [
+          "Colorado Plateau",
+          "340,000"
+        ],
+        [
+          "Taklamakan",
+          "337,000"
+        ],
+        [
+          "Sonoran",
+          "310,000"
+        ],
+        [
+          "Kyzylkum",
+          "300,000"
+        ],
+        [
+          "Thar",
+          "264,091"
+        ],
+        [
+          "Ogaden",
+          "200,000"
+        ],
+        [
+          "Ustyurt Plateau",
+          "200,000"
+        ],
+        [
+          "Margo",
+          "150,000"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Smallest Countries (km²)",
+      "source": "List of countries and dependencies by area †",
+      "rows": [
+        [
+          "Vatican City",
+          "0.44"
+        ],
+        [
+          "Monaco†",
+          "2.0"
+        ],
+        [
+          "Spratly Islands†",
+          "2.0"
+        ],
+        [
+          "Coral Sea Islands†",
+          "3.0"
+        ],
+        [
+          "Ashmore & Cartier†",
+          "5.0"
+        ],
+        [
+          "Clipperton Island†",
+          "6.0"
+        ],
+        [
+          "Gibraltar†",
+          "6.8"
+        ],
+        [
+          "Tokelau†",
+          "12"
+        ],
+        [
+          "Saba†",
+          "13"
+        ],
+        [
+          "Cocos (Keeling)†",
+          "14"
+        ],
+        [
+          "Nauru†",
+          "21"
+        ],
+        [
+          "Sint Eustatius†",
+          "21"
+        ],
+        [
+          "Saint Barthélemy†",
+          "22"
+        ],
+        [
+          "Tuvalu†",
+          "26"
+        ],
+        [
+          "Macau†",
+          "33"
+        ],
+        [
+          "U.S. Minor Outlying Is.†",
+          "34"
+        ],
+        [
+          "Sint Maarten†",
+          "34"
+        ],
+        [
+          "Norfolk Island†",
+          "36"
+        ],
+        [
+          "Pitcairn Islands†",
+          "47"
+        ],
+        [
+          "Bouvet Island†",
+          "49"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Largest Seas (km²)",
+      "source": "List of seas on Earth",
+      "rows": [
+        [
+          "Philippine Sea",
+          "5,695,000"
+        ],
+        [
+          "Coral Sea",
+          "4,791,000"
+        ],
+        [
+          "American Mediterranean",
+          "4,200,000"
+        ],
+        [
+          "Arabian Sea",
+          "3,862,000"
+        ],
+        [
+          "Sargasso Sea",
+          "3,500,000"
+        ],
+        [
+          "South China Sea",
+          "3,500,000"
+        ],
+        [
+          "Weddell Sea",
+          "2,800,000"
+        ],
+        [
+          "Caribbean Sea",
+          "2,754,000"
+        ],
+        [
+          "Mediterranean Sea",
+          "2,510,000"
+        ],
+        [
+          "Gulf of Guinea",
+          "2,350,000"
+        ],
+        [
+          "Tasman Sea",
+          "2,300,000"
+        ],
+        [
+          "Bay of Bengal",
+          "2,172,000"
+        ],
+        [
+          "Bering Sea",
+          "2,000,000"
+        ],
+        [
+          "Sea of Okhotsk",
+          "1,583,000"
+        ],
+        [
+          "Gulf of Mexico",
+          "1,550,000"
+        ],
+        [
+          "Gulf of Alaska",
+          "1,533,000"
+        ],
+        [
+          "Barents Sea",
+          "1,400,000"
+        ],
+        [
+          "Norwegian Sea",
+          "1,383,000"
+        ],
+        [
+          "East China Sea",
+          "1,249,000"
+        ],
+        [
+          "Hudson Bay",
+          "1,230,000"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Highest Waterfalls (m)",
+      "source": "List of waterfalls †",
+      "rows": [
+        [
+          "Angel Falls",
+          "979"
+        ],
+        [
+          "Tugela Falls",
+          "948"
+        ],
+        [
+          "Tres Hermanas†",
+          "914"
+        ],
+        [
+          "Olo'upena†",
+          "900"
+        ],
+        [
+          "Vinnufossen†",
+          "860"
+        ],
+        [
+          "Pu'uka'oku†",
+          "840"
+        ],
+        [
+          "Browne Falls†",
+          "836"
+        ],
+        [
+          "Ramnefjellsfossen†",
+          "818"
+        ],
+        [
+          "Waihīlau†",
+          "793"
+        ],
+        [
+          "Colonial Creek†",
+          "788"
+        ],
+        [
+          "Mongefossen†",
+          "773"
+        ],
+        [
+          "Mutarazi†",
+          "762"
+        ],
+        [
+          "Kjelfossen†",
+          "755"
+        ],
+        [
+          "Yosemite Falls†",
+          "739"
+        ],
+        [
+          "Kjeragfossen†",
+          "715"
+        ],
+        [
+          "Kadamaian†",
+          "700"
+        ],
+        [
+          "Seahpo Peak†",
+          "670"
+        ],
+        [
+          "Sulphide Creek†",
+          "665"
+        ],
+        [
+          "Jiao Lung†",
+          "600"
+        ],
+        [
+          "Sutherland Falls",
+          "580"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Wettest Places (mm/yr)",
+      "source": "Rain",
+      "rows": [
+        [
+          "Lloró",
+          "13,299"
+        ],
+        [
+          "Mile 50",
+          "12,144"
+        ],
+        [
+          "Mawsynram",
+          "11,872"
+        ],
+        [
+          "Debundscha",
+          "10,287"
+        ],
+        [
+          "Big Bog",
+          "10,269"
+        ],
+        [
+          "Quibdó",
+          "8,992"
+        ],
+        [
+          "Mount Bellenden Ker",
+          "8,636"
+        ],
+        [
+          "Hucuktlis Lake",
+          "6,502"
+        ],
+        [
+          "Crkvice",
+          "4,648"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Longest Mountain Ranges (km)",
+      "source": "List of mountain ranges",
+      "rows": [
+        [
+          "Mid-ocean ridge",
+          "65,000"
+        ],
+        [
+          "Ring of Fire",
+          "40,000"
+        ],
+        [
+          "Alpine-Himalayan belt",
+          "15,000+"
+        ],
+        [
+          "Great Escarpment (S. Africa)",
+          "5,000"
+        ],
+        [
+          "Rocky Mountains",
+          "4,830"
+        ],
+        [
+          "Great Dividing Range",
+          "3,500"
+        ],
+        [
+          "Transantarctic Mountains",
+          "3,500"
+        ],
+        [
+          "Kunlun Mountains",
+          "3,000"
+        ],
+        [
+          "Atlas Mountains",
+          "2,500"
+        ],
+        [
+          "Ural Mountains",
+          "2,500"
+        ],
+        [
+          "Appalachian Mountains",
+          "2,414"
+        ],
+        [
+          "Himalayas",
+          "~2,500"
+        ],
+        [
+          "Altai",
+          "2,000"
+        ],
+        [
+          "New Guinea Highlands",
+          "1,950"
+        ],
+        [
+          "Barisan Mountains",
+          "~1,700"
+        ],
+        [
+          "Carpathian Mountains",
+          "1,700"
+        ],
+        [
+          "Scandinavian Mountains",
+          "~1,700"
+        ],
+        [
+          "Verkhoyansk–Suntar-Khayata",
+          "1,650"
+        ],
+        [
+          "Coast Mountains",
+          "1,600"
+        ],
+        [
+          "Qin Mountains",
+          "1,600"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Most Populous Islands (millions)",
+      "source": "List of islands by population",
+      "rows": [
+        [
+          "Java",
+          "156.9"
+        ],
+        [
+          "Honshu",
+          "102.6"
+        ],
+        [
+          "Great Britain",
+          "66.3"
+        ],
+        [
+          "Luzon",
+          "64.3"
+        ],
+        [
+          "Sumatra",
+          "60.8"
+        ],
+        [
+          "Madagascar",
+          "32.0"
+        ],
+        [
+          "Mindanao",
+          "27.4"
+        ],
+        [
+          "Taiwan",
+          "23.9"
+        ],
+        [
+          "Salsette",
+          "23.7"
+        ],
+        [
+          "Borneo",
+          "23.7"
+        ],
+        [
+          "Hispaniola",
+          "22.3"
+        ],
+        [
+          "Sri Lanka",
+          "22.0"
+        ],
+        [
+          "Sulawesi",
+          "20.6"
+        ],
+        [
+          "New Guinea",
+          "14.8"
+        ],
+        [
+          "Kyushu",
+          "12.3"
+        ],
+        [
+          "Hainan",
+          "10.1"
+        ],
+        [
+          "Cuba",
+          "10.1"
+        ],
+        [
+          "Long Island",
+          "8.1"
+        ],
+        [
+          "Ireland",
+          "7.0"
+        ],
+        [
+          "Singapore Island",
+          "6.0"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Largest Bays and Gulfs (km²)",
+      "source": "List of seas on Earth †",
+      "rows": [
+        [
+          "Gulf of Guinea",
+          "2,350,000"
+        ],
+        [
+          "Bay of Bengal",
+          "2,172,000"
+        ],
+        [
+          "Gulf of Mexico",
+          "1,550,000"
+        ],
+        [
+          "Gulf of Alaska",
+          "1,533,000"
+        ],
+        [
+          "Baffin Bay†",
+          "689,000"
+        ],
+        [
+          "Gulf of Aden†",
+          "410,000"
+        ],
+        [
+          "Gulf of Thailand†",
+          "304,000"
+        ],
+        [
+          "Gulf of Carpentaria†",
+          "300,000"
+        ],
+        [
+          "Persian Gulf†",
+          "251,000"
+        ],
+        [
+          "Bay of Biscay†",
+          "223,000"
+        ],
+        [
+          "Gulf of California†",
+          "160,000"
+        ],
+        [
+          "Gulf of Bothnia†",
+          "117,000"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Largest Reservoirs (km²)",
+      "source": "List of reservoirs by surface area",
+      "rows": [
+        [
+          "Lake Victoria",
+          "66,400"
+        ],
+        [
+          "Irkutsk Reservoir",
+          "32,000"
+        ],
+        [
+          "Lake Winnipeg",
+          "24,420"
+        ],
+        [
+          "Lake Volta",
+          "8,500"
+        ],
+        [
+          "Smallwood Reservoir",
+          "6,527"
+        ],
+        [
+          "Reindeer Lake",
+          "6,500"
+        ],
+        [
+          "Kuybyshev Reservoir",
+          "6,450"
+        ],
+        [
+          "Lake Kariba",
+          "5,580"
+        ],
+        [
+          "Bukhtarma Reservoir",
+          "5,490"
+        ],
+        [
+          "Bratsk Reservoir",
+          "5,470"
+        ],
+        [
+          "Lake Nasser",
+          "5,200"
+        ],
+        [
+          "Rybinsk Reservoir",
+          "4,550"
+        ],
+        [
+          "Caniapiscau Reservoir",
+          "4,318"
+        ],
+        [
+          "Lake Guri",
+          "4,250"
+        ],
+        [
+          "Sobradinho Reservoir",
+          "4,225"
+        ],
+        [
+          "Volgograd Reservoir",
+          "3,117"
+        ],
+        [
+          "Lago Tucuruí",
+          "2,875"
+        ],
+        [
+          "Robert-Bourassa Reservoir",
+          "2,815"
+        ],
+        [
+          "Tsimlyansk Reservoir",
+          "2,702"
+        ],
+        [
+          "Cahora Bassa Lake",
+          "2,665"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Most Spoken Native Languages (millions)",
+      "source": "List of languages by number of native speakers",
+      "rows": [
+        [
+          "Mandarin Chinese",
+          "988"
+        ],
+        [
+          "Spanish",
+          "487"
+        ],
+        [
+          "English",
+          "372"
+        ],
+        [
+          "Hindi",
+          "347"
+        ],
+        [
+          "Portuguese",
+          "252"
+        ],
+        [
+          "Bengali",
+          "232"
+        ],
+        [
+          "Punjabi",
+          "156"
+        ],
+        [
+          "Russian",
+          "145"
+        ],
+        [
+          "Japanese",
+          "124"
+        ],
+        [
+          "Turkish",
+          "86"
+        ],
+        [
+          "Vietnamese",
+          "86"
+        ],
+        [
+          "Yue Chinese",
+          "85"
+        ],
+        [
+          "Egyptian Arabic",
+          "83"
+        ],
+        [
+          "Wu Chinese",
+          "83"
+        ],
+        [
+          "Marathi",
+          "83"
+        ],
+        [
+          "Telugu",
+          "83"
+        ],
+        [
+          "Korean",
+          "82"
+        ],
+        [
+          "Tamil",
+          "79"
+        ],
+        [
+          "Urdu",
+          "78"
+        ],
+        [
+          "Indonesian",
+          "78"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Human Development Index (2025)",
+      "source": "Human Development Index †",
+      "rows": [
+        [
+          "Iceland",
+          "0.975"
+        ],
+        [
+          "Norway",
+          "0.973"
+        ],
+        [
+          "Switzerland",
+          "0.971"
+        ],
+        [
+          "Hong Kong",
+          "0.970"
+        ],
+        [
+          "Denmark",
+          "0.964"
+        ],
+        [
+          "Germany",
+          "0.963"
+        ],
+        [
+          "Sweden",
+          "0.962"
+        ],
+        [
+          "Australia",
+          "0.961"
+        ],
+        [
+          "Netherlands",
+          "0.960"
+        ],
+        [
+          "Belgium",
+          "0.956"
+        ],
+        [
+          "Ireland†",
+          "n/a"
+        ],
+        [
+          "Finland",
+          "0.950"
+        ],
+        [
+          "United Arab Emirates†",
+          "n/a"
+        ],
+        [
+          "Singapore",
+          "0.949"
+        ],
+        [
+          "South Korea",
+          "0.948"
+        ],
+        [
+          "United Kingdom†",
+          "n/a"
+        ],
+        [
+          "New Zealand",
+          "0.941"
+        ],
+        [
+          "United States",
+          "0.940"
+        ],
+        [
+          "Canada",
+          "0.938"
+        ],
+        [
+          "Luxembourg†",
+          "n/a"
+        ]
+      ]
+    },
+    {
+      "band": "top",
+      "title": "Inequality-adjusted HDI (2025)",
+      "source": "Inequality-adjusted Human Development Index",
+      "rows": [
+        [
+          "Norway",
+          "0.930"
+        ],
+        [
+          "Iceland",
+          "0.920"
+        ],
+        [
+          "Netherlands",
+          "0.896"
+        ],
+        [
+          "Switzerland",
+          "0.895"
+        ],
+        [
+          "Denmark",
+          "0.895"
+        ],
+        [
+          "Finland",
+          "0.895"
+        ],
+        [
+          "Belgium",
+          "0.893"
+        ],
+        [
+          "Ireland",
+          "0.892"
+        ],
+        [
+          "Slovenia",
+          "0.889"
+        ],
+        [
+          "Sweden",
+          "0.888"
+        ],
+        [
+          "Australia",
+          "0.880"
+        ],
+        [
+          "Germany",
+          "0.876"
+        ],
+        [
+          "United Arab Emirates",
+          "0.874"
+        ],
+        [
+          "United Kingdom",
+          "0.873"
+        ],
+        [
+          "South Korea",
+          "0.866"
+        ],
+        [
+          "Canada",
+          "0.865"
+        ],
+        [
+          "Czechia",
+          "0.863"
+        ],
+        [
+          "New Zealand",
+          "0.862"
+        ],
+        [
+          "Japan",
+          "0.859"
+        ],
+        [
+          "Austria",
+          "0.858"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Most Populous Cities (millions)",
+      "source": "UN World Urbanization Prospects 2025",
+      "rows": [
+        [
+          "Jakarta",
+          "41.9"
+        ],
+        [
+          "Dhaka",
+          "36.6"
+        ],
+        [
+          "Tokyo",
+          "33.4"
+        ],
+        [
+          "Delhi",
+          "30.2"
+        ],
+        [
+          "Shanghai",
+          "29.6"
+        ],
+        [
+          "Guangzhou",
+          "27.6"
+        ],
+        [
+          "Cairo",
+          "25.6"
+        ],
+        [
+          "Manila",
+          "24.7"
+        ],
+        [
+          "Kolkata",
+          "22.5"
+        ],
+        [
+          "Seoul",
+          "22.5"
+        ],
+        [
+          "Karachi",
+          "21.4"
+        ],
+        [
+          "Mumbai",
+          "20.2"
+        ],
+        [
+          "São Paulo",
+          "19.0"
+        ],
+        [
+          "Bangkok",
+          "18.2"
+        ],
+        [
+          "Mexico City",
+          "17.7"
+        ],
+        [
+          "Beijing",
+          "17.0"
+        ],
+        [
+          "Lahore",
+          "15.2"
+        ],
+        [
+          "Istanbul",
+          "15.0"
+        ],
+        [
+          "Moscow",
+          "14.5"
+        ],
+        [
+          "Ho Chi Minh City",
+          "14.1"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Deepest Ocean Trenches (m)",
+      "source": "Oceanic trench",
+      "rows": [
+        [
+          "Mariana Trench",
+          "10,925"
+        ],
+        [
+          "Tonga Trench",
+          "10,820"
+        ],
+        [
+          "Philippine Trench",
+          "10,540"
+        ],
+        [
+          "Kermadec Trench",
+          "10,047"
+        ],
+        [
+          "Izu–Bonin Trench",
+          "9,810"
+        ],
+        [
+          "Kuril–Kamchatka",
+          "9,604"
+        ],
+        [
+          "New Britain Trench",
+          "9,140"
+        ],
+        [
+          "Japan Trench",
+          "8,412"
+        ],
+        [
+          "Puerto Rico Trench",
+          "8,376"
+        ],
+        [
+          "South Sandwich (Meteor)",
+          "8,266"
+        ],
+        [
+          "Peru–Chile Trench",
+          "8,055"
+        ],
+        [
+          "Cayman Trench",
+          "7,686"
+        ],
+        [
+          "South Sandwich (Factorian)",
+          "7,334"
+        ],
+        [
+          "India Trench",
+          "7,225"
+        ],
+        [
+          "Sunda Trench",
+          "7,192"
+        ],
+        [
+          "Mauritius Trench",
+          "6,875"
+        ],
+        [
+          "Ceylon Trench",
+          "6,400"
+        ],
+        [
+          "Somalia Trench",
+          "6,084"
+        ],
+        [
+          "Madagascar Trench",
+          "6,048"
+        ],
+        [
+          "Puerto Rico (Rio Bermuda)",
+          "5,625"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Tallest Buildings (m)",
+      "source": "List of tallest buildings",
+      "rows": [
+        [
+          "Burj Khalifa",
+          "828"
+        ],
+        [
+          "Merdeka Maybank Tower",
+          "678.9"
+        ],
+        [
+          "Shanghai Tower",
+          "632"
+        ],
+        [
+          "Mecca Royal Clock Tower",
+          "601"
+        ],
+        [
+          "Ping An Finance Centre",
+          "599.1"
+        ],
+        [
+          "Lotte World Tower",
+          "554.5"
+        ],
+        [
+          "One World Trade Center",
+          "541.3"
+        ],
+        [
+          "Guangzhou CTF Finance",
+          "530"
+        ],
+        [
+          "Tianjin CTF Finance†",
+          "530.4"
+        ],
+        [
+          "CITIC Tower",
+          "527.7"
+        ],
+        [
+          "Taipei 101",
+          "508"
+        ],
+        [
+          "Shanghai World Financial",
+          "492"
+        ],
+        [
+          "International Commerce Centre",
+          "484"
+        ],
+        [
+          "Wuhan Greenland Center",
+          "475.6"
+        ],
+        [
+          "Central Park Tower",
+          "472.4"
+        ],
+        [
+          "Lakhta Center",
+          "462"
+        ],
+        [
+          "Landmark 81",
+          "461.2"
+        ],
+        [
+          "International Land-Sea Center",
+          "458"
+        ],
+        [
+          "The Exchange 106",
+          "453.6"
+        ],
+        [
+          "Changsha IFS T1",
+          "452.1"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Deepest Lakes (m)",
+      "source": "List of lakes by depth",
+      "rows": [
+        [
+          "Lake Baikal",
+          "1,642"
+        ],
+        [
+          "Lake Tanganyika",
+          "1,470"
+        ],
+        [
+          "Caspian Sea",
+          "1,025"
+        ],
+        [
+          "Vostok†",
+          "~900"
+        ],
+        [
+          "Viedma†",
+          "~900"
+        ],
+        [
+          "O'Higgins–San Martín†",
+          "799"
+        ],
+        [
+          "Argentino†",
+          "719"
+        ],
+        [
+          "Lake Malawi",
+          "706"
+        ],
+        [
+          "Issyk-Kul",
+          "668"
+        ],
+        [
+          "Great Slave Lake",
+          "614"
+        ],
+        [
+          "Crater Lake",
+          "594"
+        ],
+        [
+          "Lake Matano",
+          "590"
+        ],
+        [
+          "General Carrera–Buenos Aires†",
+          "586"
+        ],
+        [
+          "Hornindalsvatnet",
+          "514"
+        ],
+        [
+          "Quesnel†",
+          "511"
+        ],
+        [
+          "Sarez†",
+          "505"
+        ],
+        [
+          "Lake Toba",
+          "505"
+        ],
+        [
+          "Lake Tahoe",
+          "501"
+        ],
+        [
+          "Salvatnet†",
+          "482"
+        ],
+        [
+          "Lake Kivu",
+          "480"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Highest Capital Cities (m)",
+      "source": "List of capital cities by elevation",
+      "rows": [
+        [
+          "La Paz",
+          "3,640"
+        ],
+        [
+          "Quito",
+          "2,850"
+        ],
+        [
+          "Sucre",
+          "2,790"
+        ],
+        [
+          "Bogotá",
+          "2,625"
+        ],
+        [
+          "Addis Ababa",
+          "2,355"
+        ],
+        [
+          "Thimphu",
+          "2,334"
+        ],
+        [
+          "Asmara",
+          "2,325"
+        ],
+        [
+          "Sanaa",
+          "2,250"
+        ],
+        [
+          "Mexico City",
+          "2,240"
+        ],
+        [
+          "Nairobi",
+          "1,795"
+        ],
+        [
+          "Kabul",
+          "1,790"
+        ],
+        [
+          "Windhoek",
+          "1,721"
+        ],
+        [
+          "Maseru",
+          "1,673"
+        ],
+        [
+          "Kigali",
+          "1,567"
+        ],
+        [
+          "Guatemala City",
+          "1,529"
+        ],
+        [
+          "Gitega",
+          "1,504"
+        ],
+        [
+          "Harare",
+          "1,483"
+        ],
+        [
+          "Tehran",
+          "1,400"
+        ],
+        [
+          "Kathmandu",
+          "1,400"
+        ],
+        [
+          "Ulaanbaatar",
+          "1,350"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Most Visited Countries (million arrivals)",
+      "source": "World Tourism rankings †",
+      "rows": [
+        [
+          "France",
+          "102.0"
+        ],
+        [
+          "Spain",
+          "93.8"
+        ],
+        [
+          "United States",
+          "72.4"
+        ],
+        [
+          "Türkiye",
+          "60.6"
+        ],
+        [
+          "Italy",
+          "57.7"
+        ],
+        [
+          "Mexico",
+          "45.0"
+        ],
+        [
+          "United Kingdom",
+          "41.8"
+        ],
+        [
+          "Germany",
+          "37.5"
+        ],
+        [
+          "Japan",
+          "36.9"
+        ],
+        [
+          "Greece",
+          "36.0"
+        ],
+        [
+          "Thailand†",
+          "35.5"
+        ],
+        [
+          "Austria†",
+          "31.0"
+        ],
+        [
+          "Hungary†",
+          "23.5"
+        ],
+        [
+          "Netherlands†",
+          "21.0"
+        ],
+        [
+          "Croatia†",
+          "21.0"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Longest Coastlines (km)",
+      "source": "Coastline †",
+      "rows": [
+        [
+          "Canada",
+          "265,523"
+        ],
+        [
+          "United States",
+          "133,312"
+        ],
+        [
+          "Russia",
+          "110,310"
+        ],
+        [
+          "Indonesia",
+          "95,181"
+        ],
+        [
+          "Chile",
+          "78,563"
+        ],
+        [
+          "Australia",
+          "66,530"
+        ],
+        [
+          "Norway",
+          "53,199"
+        ],
+        [
+          "Philippines",
+          "33,900"
+        ],
+        [
+          "Brazil",
+          "33,379"
+        ],
+        [
+          "Finland",
+          "31,119"
+        ],
+        [
+          "China",
+          "30,017"
+        ],
+        [
+          "Japan",
+          "29,020"
+        ],
+        [
+          "Sweden",
+          "26,384"
+        ],
+        [
+          "Mexico",
+          "23,761"
+        ],
+        [
+          "Papua New Guinea",
+          "20,197"
+        ],
+        [
+          "United Kingdom",
+          "19,717"
+        ],
+        [
+          "New Zealand",
+          "17,209"
+        ],
+        [
+          "India",
+          "17,181"
+        ],
+        [
+          "Greece",
+          "15,147"
+        ],
+        [
+          "Myanmar",
+          "14,708"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Largest Religions (billions)",
+      "source": "List of religious populations",
+      "rows": [
+        [
+          "Christianity",
+          "2.27"
+        ],
+        [
+          "Islam",
+          "2.02"
+        ],
+        [
+          "Unaffiliated (irreligion)",
+          "1.91"
+        ],
+        [
+          "Hinduism",
+          "1.18"
+        ],
+        [
+          "Buddhism",
+          "0.32"
+        ],
+        [
+          "Other religions",
+          "0.17"
+        ],
+        [
+          "Judaism",
+          "0.01"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Highest Volcanoes (m)",
+      "source": "List of volcanoes by elevation",
+      "rows": [
+        [
+          "Ojos del Salado",
+          "6,893"
+        ],
+        [
+          "Monte Pissis",
+          "6,793"
+        ],
+        [
+          "Nevado Tres Cruces",
+          "6,748"
+        ],
+        [
+          "Llullaillaco",
+          "6,739"
+        ],
+        [
+          "Tipas",
+          "6,660"
+        ],
+        [
+          "Nevado Tres Cruces Central",
+          "6,629"
+        ],
+        [
+          "Incahuasi",
+          "6,621"
+        ],
+        [
+          "Tupungato",
+          "6,570"
+        ],
+        [
+          "Nevado Sajama",
+          "6,542"
+        ],
+        [
+          "Coropuna",
+          "6,425"
+        ],
+        [
+          "Cerro El Cóndor",
+          "6,414"
+        ],
+        [
+          "Antofalla",
+          "6,409"
+        ],
+        [
+          "Parinacota",
+          "6,348"
+        ],
+        [
+          "Ampato",
+          "6,288"
+        ],
+        [
+          "Chimborazo",
+          "6,267"
+        ],
+        [
+          "Los Patos",
+          "6,239"
+        ],
+        [
+          "Pular",
+          "6,233"
+        ],
+        [
+          "Cerro Solo",
+          "6,190"
+        ],
+        [
+          "Aucanquilcha",
+          "6,176"
+        ],
+        [
+          "San Pedro",
+          "6,145"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Largest Stadiums (capacity)",
+      "source": "List of stadiums by capacity",
+      "rows": [
+        [
+          "Narendra Modi Stadium",
+          "132,000"
+        ],
+        [
+          "Rungrado 1st of May",
+          "113,281"
+        ],
+        [
+          "Michigan Stadium",
+          "107,601"
+        ],
+        [
+          "Beaver Stadium",
+          "106,572"
+        ],
+        [
+          "Ohio Stadium",
+          "102,780"
+        ],
+        [
+          "Kyle Field",
+          "102,733"
+        ],
+        [
+          "Tiger Stadium",
+          "102,321"
+        ],
+        [
+          "Neyland Stadium",
+          "101,915"
+        ],
+        [
+          "Darrell K Royal–Texas Memorial",
+          "100,119"
+        ],
+        [
+          "Bryant–Denny Stadium",
+          "100,077"
+        ],
+        [
+          "Melbourne Cricket Ground",
+          "100,024"
+        ],
+        [
+          "Camp Nou",
+          "99,354"
+        ],
+        [
+          "FNB Stadium",
+          "94,736"
+        ],
+        [
+          "Misr Stadium",
+          "93,940"
+        ],
+        [
+          "Sanford Stadium",
+          "93,033"
+        ],
+        [
+          "Cotton Bowl",
+          "92,100"
+        ],
+        [
+          "Wembley Stadium",
+          "90,000"
+        ],
+        [
+          "Rose Bowl",
+          "89,702"
+        ],
+        [
+          "Lusail Stadium",
+          "88,966"
+        ],
+        [
+          "Ben Hill Griffin Stadium",
+          "88,548"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Longest Caves (km)",
+      "source": "List of longest caves",
+      "rows": [
+        [
+          "Mammoth Cave",
+          "685.6"
+        ],
+        [
+          "Sistema Ox Bel Ha",
+          "541.7"
+        ],
+        [
+          "Shuanghedong Cave",
+          "481.5"
+        ],
+        [
+          "Sistema Sac Actun",
+          "387.1"
+        ],
+        [
+          "Jewel Cave",
+          "354.6"
+        ],
+        [
+          "Wind Cave",
+          "270.4"
+        ],
+        [
+          "Clearwater Cave System",
+          "268.6"
+        ],
+        [
+          "Optymistychna Cave",
+          "264.5"
+        ],
+        [
+          "Lechuguilla Cave",
+          "244.7"
+        ],
+        [
+          "Sistema del Alto Tejuelo",
+          "223.0"
+        ],
+        [
+          "Fisher Ridge Cave System",
+          "215.9"
+        ],
+        [
+          "Hölloch",
+          "213.2"
+        ],
+        [
+          "Siebenhengste-Hohgant",
+          "164.5"
+        ],
+        [
+          "Schönberg Cave System",
+          "159.6"
+        ],
+        [
+          "Mortillano system",
+          "148.6"
+        ],
+        [
+          "Priest's Grotto",
+          "142.1"
+        ],
+        [
+          "Schwarzmooskogel",
+          "141.4"
+        ],
+        [
+          "Marosakabe cave system",
+          "132"
+        ],
+        [
+          "Réseau Félix Trombe",
+          "127.6"
+        ],
+        [
+          "Bullita Cave",
+          "123"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Largest Power Plants (MW)",
+      "source": "List of largest power stations",
+      "rows": [
+        [
+          "Three Gorges",
+          "22,500"
+        ],
+        [
+          "Gonghe Talatan",
+          "21,000"
+        ],
+        [
+          "Ningdong",
+          "18,000"
+        ],
+        [
+          "Baihetan",
+          "16,000"
+        ],
+        [
+          "Itaipu",
+          "14,000"
+        ],
+        [
+          "Xiluodu",
+          "13,860"
+        ],
+        [
+          "Belo Monte",
+          "11,233"
+        ],
+        [
+          "Guri",
+          "10,235"
+        ],
+        [
+          "Wudongde",
+          "10,200"
+        ],
+        [
+          "Jebel Ali",
+          "8,695"
+        ],
+        [
+          "Tucuruí",
+          "8,370"
+        ],
+        [
+          "Jiuquan (Gansu)",
+          "7,965"
+        ],
+        [
+          "Xiangjiaba",
+          "7,798"
+        ],
+        [
+          "Robert-Bourassa",
+          "7,722"
+        ],
+        [
+          "Kori",
+          "7,489"
+        ],
+        [
+          "Hanul",
+          "7,268"
+        ],
+        [
+          "Grand Coulee",
+          "6,809"
+        ],
+        [
+          "Tuoketuo",
+          "6,720"
+        ],
+        [
+          "Bruce",
+          "6,610"
+        ],
+        [
+          "Longtan",
+          "6,426"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Largest Salt Flats (km²)",
+      "source": "from memory †",
+      "rows": [
+        [
+          "Salar de Uyuni",
+          "10,582"
+        ],
+        [
+          "Lake Eyre",
+          "9,500"
+        ],
+        [
+          "Chott el Djerid",
+          "5,000"
+        ],
+        [
+          "Makgadikgadi",
+          "4,500"
+        ],
+        [
+          "Salar de Atacama",
+          "3,000"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Tallest Trees (m)",
+      "source": "List of tallest trees",
+      "rows": [
+        [
+          "Hyperion (Coast redwood)",
+          "116.2"
+        ],
+        [
+          "South Tibetan Cypress No. I",
+          "102.3"
+        ],
+        [
+          "Sitka spruce",
+          "100.2"
+        ],
+        [
+          "Coast Douglas-fir",
+          "99.5"
+        ],
+        [
+          "Menara (Yellow meranti)",
+          "97.6"
+        ],
+        [
+          "Giant sequoia",
+          "96.4"
+        ],
+        [
+          "Centurion (Mountain ash)",
+          "96.0"
+        ],
+        [
+          "Mother and Daughter (Southern blue gum)",
+          "92.0"
+        ],
+        [
+          "White Knight (Manna gum)",
+          "91.3"
+        ],
+        [
+          "Goat Marsh Giant (Noble fir)",
+          "89.9"
+        ],
+        [
+          "Dinizia excelsa",
+          "88.5"
+        ],
+        [
+          "Princess Picabella (Brown top stringbark)",
+          "88.5"
+        ],
+        [
+          "Alpine ash",
+          "87.9"
+        ],
+        [
+          "Pontianak Putih Cantik (Mengaris)",
+          "85.8"
+        ],
+        [
+          "Mountain grey gum",
+          "85.0"
+        ],
+        [
+          "Stewart Karri (Karri)",
+          "85.0"
+        ],
+        [
+          "Shorea argentifolia",
+          "84.9"
+        ],
+        [
+          "Shorea superba",
+          "84.4"
+        ],
+        [
+          "Shining gum",
+          "84.3"
+        ],
+        [
+          "Heaven Sword (Taiwania)",
+          "84.1"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "GDP, IMF 2026 (million US$)",
+      "source": "List of countries by GDP (nominal)",
+      "rows": [
+        [
+          "United States",
+          "32,642,373"
+        ],
+        [
+          "China",
+          "21,546,403"
+        ],
+        [
+          "Germany",
+          "5,471,299"
+        ],
+        [
+          "Japan",
+          "4,341,986"
+        ],
+        [
+          "United Kingdom",
+          "4,268,446"
+        ],
+        [
+          "India",
+          "4,060,207"
+        ],
+        [
+          "France",
+          "3,554,155"
+        ],
+        [
+          "Russia",
+          "2,861,156"
+        ],
+        [
+          "Italy",
+          "2,701,737"
+        ],
+        [
+          "Brazil",
+          "2,654,761"
+        ],
+        [
+          "Canada",
+          "2,490,256"
+        ],
+        [
+          "South Korea",
+          "2,245,847"
+        ],
+        [
+          "Mexico",
+          "2,176,236"
+        ],
+        [
+          "Australia",
+          "2,110,657"
+        ],
+        [
+          "Spain",
+          "2,085,276"
+        ],
+        [
+          "Turkey",
+          "1,817,987"
+        ],
+        [
+          "Indonesia",
+          "1,479,954"
+        ],
+        [
+          "Netherlands",
+          "1,423,856"
+        ],
+        [
+          "Saudi Arabia",
+          "1,343,346"
+        ],
+        [
+          "Switzerland",
+          "1,135,739"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "GDP per Capita (US$)",
+      "source": "List of countries by GDP (nominal) per capita",
+      "rows": [
+        [
+          "Monaco",
+          "312,317"
+        ],
+        [
+          "Liechtenstein (2024)",
+          "220,167"
+        ],
+        [
+          "Luxembourg",
+          "147,252"
+        ],
+        [
+          "Bermuda",
+          "145,922"
+        ],
+        [
+          "Ireland",
+          "131,593"
+        ],
+        [
+          "Switzerland",
+          "114,769"
+        ],
+        [
+          "Cayman Islands",
+          "107,017"
+        ],
+        [
+          "Singapore",
+          "98,814"
+        ],
+        [
+          "Iceland",
+          "98,324"
+        ],
+        [
+          "Norway",
+          "94,594"
+        ],
+        [
+          "United States",
+          "90,027"
+        ],
+        [
+          "Isle of Man (2023)",
+          "90,015"
+        ],
+        [
+          "Faroe Islands",
+          "81,150"
+        ],
+        [
+          "Denmark",
+          "76,970"
+        ],
+        [
+          "Macau",
+          "75,902"
+        ],
+        [
+          "Channel Islands (2023)",
+          "74,586"
+        ],
+        [
+          "Netherlands",
+          "73,684"
+        ],
+        [
+          "Australia",
+          "65,130"
+        ],
+        [
+          "Israel",
+          "60,337"
+        ],
+        [
+          "San Marino (2023)",
+          "59,871"
+        ]
+      ]
+    },
+    {
+      "band": "source-map",
+      "title": "Most Populous Countries",
+      "source": "Worldometer 2026",
+      "rows": [
+        [
+          "India",
+          "1,476,625,576"
+        ],
+        [
+          "China",
+          "1,412,914,089"
+        ],
+        [
+          "United States",
+          "349,035,494"
+        ],
+        [
+          "Indonesia",
+          "287,886,782"
+        ],
+        [
+          "Pakistan",
+          "259,299,792"
+        ],
+        [
+          "Nigeria",
+          "242,431,832"
+        ],
+        [
+          "Brazil",
+          "213,562,666"
+        ],
+        [
+          "Bangladesh",
+          "177,818,044"
+        ],
+        [
+          "Russia",
+          "143,394,458"
+        ],
+        [
+          "Ethiopia",
+          "138,902,185"
+        ],
+        [
+          "Mexico",
+          "132,997,658"
+        ],
+        [
+          "Japan",
+          "122,427,731"
+        ],
+        [
+          "Egypt",
+          "120,101,175"
+        ],
+        [
+          "Philippines",
+          "117,724,472"
+        ],
+        [
+          "DR Congo",
+          "116,452,162"
+        ],
+        [
+          "Vietnam",
+          "102,177,431"
+        ],
+        [
+          "Iran",
+          "93,168,497"
+        ],
+        [
+          "Türkiye",
+          "87,926,082"
+        ],
+        [
+          "Germany",
+          "83,644,258"
+        ],
+        [
+          "Tanzania",
+          "72,563,780"
+        ]
+      ]
+    },
+    {
+      "band": "bottom",
+      "title": "Tectonic Plates (million km²)",
+      "source": "List of tectonic plates",
+      "rows": [
+        [
+          "Pacific",
+          "103.3"
+        ],
+        [
+          "North American",
+          "75.9"
+        ],
+        [
+          "Eurasian",
+          "67.8"
+        ],
+        [
+          "African",
+          "61.3"
+        ],
+        [
+          "Antarctic",
+          "60.9"
+        ],
+        [
+          "Indo-Australian",
+          "58.9"
+        ],
+        [
+          "Australian",
+          "47.0"
+        ],
+        [
+          "South American",
+          "43.6"
+        ],
+        [
+          "Somali",
+          "16.7"
+        ],
+        [
+          "Nazca",
+          "15.6"
+        ],
+        [
+          "Indian",
+          "11.9"
+        ],
+        [
+          "Philippine Sea",
+          "5.5"
+        ],
+        [
+          "Arabian",
+          "5.0"
+        ],
+        [
+          "Caribbean",
+          "3.3"
+        ],
+        [
+          "Cocos",
+          "2.9"
+        ],
+        [
+          "Caroline",
+          "1.7"
+        ],
+        [
+          "Scotia",
+          "1.6"
+        ],
+        [
+          "Burma",
+          "1.1"
+        ],
+        [
+          "New Hebrides",
+          "1.1"
+        ],
+        [
+          "Juan de Fuca",
+          "0.25"
+        ]
+      ]
+    }
+  ]
+}

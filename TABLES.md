@@ -1,0 +1,877 @@
+# Tables on the Equal Earth map
+
+Generated from `tables.json` by `stats_panels.py`. Edit `tables.json`, then re-run the script.
+
+**Key:** † = value not verified on the page, or missing from it. "from memory" in a source line = no source found yet.
+
+## Top band
+
+### Largest Islands by Area (km²)
+
+_List of islands by area_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Greenland | 2,108,459 |
+| 2 | New Guinea | 773,751 |
+| 3 | Borneo | 723,154 |
+| 4 | Madagascar | 592,521 |
+| 5 | Baffin Island | 507,205 |
+| 6 | Sumatra | 428,134 |
+| 7 | Honshu | 228,296 |
+| 8 | Victoria Island | 219,191 |
+| 9 | Great Britain | 218,635 |
+| 10 | Ellesmere Island | 197,790 |
+| 11 | Sulawesi | 169,981 |
+| 12 | South Island (NZ) | 150,683 |
+| 13 | Java | 127,467 |
+| 14 | North Island (NZ) | 114,573 |
+| 15 | Newfoundland | 108,878 |
+| 16 | Cuba | 105,468 |
+| 17 | Luzon | 104,835 |
+| 18 | Iceland | 100,261 |
+| 19 | Mindanao | 94,469 |
+| 20 | Ireland | 83,721 |
+
+### Largest Lakes by Area (km²)
+
+_List of lakes by area_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Caspian Sea | 389,000 |
+| 2 | Lake Superior | 82,100 |
+| 3 | Lake Victoria | 59,940 |
+| 4 | Lake Huron | 59,570 |
+| 5 | Lake Michigan | 57,800 |
+| 6 | Lake Tanganyika | 32,900 |
+| 7 | Lake Baikal | 31,722 |
+| 8 | Great Bear Lake | 31,153 |
+| 9 | Lake Malawi | 29,600 |
+| 10 | Great Slave Lake | 27,200 |
+| 11 | Lake Erie | 25,667 |
+| 12 | Lake Winnipeg | 24,514 |
+| 13 | Lake Ontario | 19,011 |
+| 14 | Lake Ladoga | 17,700 |
+| 15 | Lake Balkhash | 16,400 |
+| 16 | Vostok | 12,500 |
+| 17 | Lake Onega | 9,700 |
+| 18 | Lake Titicaca | 8,372 |
+| 19 | Lake Nicaragua | 8,264 |
+| 20 | Lake Athabasca | 7,850 |
+
+### Longest Rivers (km)
+
+_List of river systems by length_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Nile | 6,650 |
+| 2 | Amazon | 6,400 |
+| 3 | Yangtze | 6,300 |
+| 4 | Mississippi–Missouri | 6,275 |
+| 5 | Yenisei | 5,539 |
+| 6 | Yellow River | 5,464 |
+| 7 | Ob–Irtysh | 5,410 |
+| 8 | Paraná | 4,880 |
+| 9 | Congo | 4,700 |
+| 10 | Amur | 4,444 |
+| 11 | Lena | 4,400 |
+| 12 | Mekong | 4,350 |
+| 13 | Mackenzie | 4,241 |
+| 14 | Niger | 4,200 |
+| 15 | Brahmaputra | 3,969 |
+| 16 | Murray–Darling | 3,672 |
+| 17 | Tocantins–Araguaia | 3,650 |
+| 18 | Volga | 3,645 |
+| 19 | Shatt al-Arab | 3,596 |
+| 20 | Madeira | 3,380 |
+
+### Highest Mountains (m)
+
+_List of highest mountains on Earth †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Mount Everest | 8,849 |
+| 2 | K2 | 8,611 |
+| 3 | Kangchenjunga | 8,586 |
+| 4 | Lhotse | 8,516 |
+| 5 | Makalu | 8,485 |
+| 6 | Cho Oyu | 8,188 |
+| 7 | Dhaulagiri I | 8,167 |
+| 8 | Manaslu | 8,163 |
+| 9 | Nanga Parbat | 8,126 |
+| 10 | Annapurna I | 8,091 |
+| 11 | Gasherbrum I† | 8,080 |
+| 12 | Broad Peak† | 8,051 |
+| 13 | Gasherbrum II† | 8,035 |
+| 14 | Shishapangma† | 8,027 |
+| 15 | Gyachung Kang† | 7,952 |
+| 16 | Gasherbrum III† | 7,946 |
+| 17 | Annapurna II† | 7,937 |
+| 18 | Gasherbrum IV† | 7,932 |
+| 19 | Himalchuli† | 7,893 |
+| 20 | Distaghil Sar† | 7,884 |
+
+### Largest Deserts (km²)
+
+_List of deserts by area_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Antarctic | 14,200,000 |
+| 2 | Arctic | 13,900,000 |
+| 3 | Sahara | 9,200,000 |
+| 4 | Arabian | 2,330,000 |
+| 5 | Great Australian | 1,371,000 |
+| 6 | Gobi | 1,295,000 |
+| 7 | Kalahari | 900,000 |
+| 8 | Patagonian | 673,000 |
+| 9 | Syrian | 500,000 |
+| 10 | Great Basin | 492,000 |
+| 11 | Chihuahuan | 450,000 |
+| 12 | Karakum | 350,000 |
+| 13 | Colorado Plateau | 340,000 |
+| 14 | Taklamakan | 337,000 |
+| 15 | Sonoran | 310,000 |
+| 16 | Kyzylkum | 300,000 |
+| 17 | Thar | 264,091 |
+| 18 | Ogaden | 200,000 |
+| 19 | Ustyurt Plateau | 200,000 |
+| 20 | Margo | 150,000 |
+
+### Smallest Countries (km²)
+
+_List of countries and dependencies by area †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Vatican City | 0.44 |
+| 2 | Monaco† | 2.0 |
+| 3 | Spratly Islands† | 2.0 |
+| 4 | Coral Sea Islands† | 3.0 |
+| 5 | Ashmore & Cartier† | 5.0 |
+| 6 | Clipperton Island† | 6.0 |
+| 7 | Gibraltar† | 6.8 |
+| 8 | Tokelau† | 12 |
+| 9 | Saba† | 13 |
+| 10 | Cocos (Keeling)† | 14 |
+| 11 | Nauru† | 21 |
+| 12 | Sint Eustatius† | 21 |
+| 13 | Saint Barthélemy† | 22 |
+| 14 | Tuvalu† | 26 |
+| 15 | Macau† | 33 |
+| 16 | U.S. Minor Outlying Is.† | 34 |
+| 17 | Sint Maarten† | 34 |
+| 18 | Norfolk Island† | 36 |
+| 19 | Pitcairn Islands† | 47 |
+| 20 | Bouvet Island† | 49 |
+
+### Largest Seas (km²)
+
+_List of seas on Earth_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Philippine Sea | 5,695,000 |
+| 2 | Coral Sea | 4,791,000 |
+| 3 | American Mediterranean | 4,200,000 |
+| 4 | Arabian Sea | 3,862,000 |
+| 5 | Sargasso Sea | 3,500,000 |
+| 6 | South China Sea | 3,500,000 |
+| 7 | Weddell Sea | 2,800,000 |
+| 8 | Caribbean Sea | 2,754,000 |
+| 9 | Mediterranean Sea | 2,510,000 |
+| 10 | Gulf of Guinea | 2,350,000 |
+| 11 | Tasman Sea | 2,300,000 |
+| 12 | Bay of Bengal | 2,172,000 |
+| 13 | Bering Sea | 2,000,000 |
+| 14 | Sea of Okhotsk | 1,583,000 |
+| 15 | Gulf of Mexico | 1,550,000 |
+| 16 | Gulf of Alaska | 1,533,000 |
+| 17 | Barents Sea | 1,400,000 |
+| 18 | Norwegian Sea | 1,383,000 |
+| 19 | East China Sea | 1,249,000 |
+| 20 | Hudson Bay | 1,230,000 |
+
+### Highest Waterfalls (m)
+
+_List of waterfalls †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Angel Falls | 979 |
+| 2 | Tugela Falls | 948 |
+| 3 | Tres Hermanas† | 914 |
+| 4 | Olo'upena† | 900 |
+| 5 | Vinnufossen† | 860 |
+| 6 | Pu'uka'oku† | 840 |
+| 7 | Browne Falls† | 836 |
+| 8 | Ramnefjellsfossen† | 818 |
+| 9 | Waihīlau† | 793 |
+| 10 | Colonial Creek† | 788 |
+| 11 | Mongefossen† | 773 |
+| 12 | Mutarazi† | 762 |
+| 13 | Kjelfossen† | 755 |
+| 14 | Yosemite Falls† | 739 |
+| 15 | Kjeragfossen† | 715 |
+| 16 | Kadamaian† | 700 |
+| 17 | Seahpo Peak† | 670 |
+| 18 | Sulphide Creek† | 665 |
+| 19 | Jiao Lung† | 600 |
+| 20 | Sutherland Falls | 580 |
+
+### Wettest Places (mm/yr)
+
+_Rain_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Lloró | 13,299 |
+| 2 | Mile 50 | 12,144 |
+| 3 | Mawsynram | 11,872 |
+| 4 | Debundscha | 10,287 |
+| 5 | Big Bog | 10,269 |
+| 6 | Quibdó | 8,992 |
+| 7 | Mount Bellenden Ker | 8,636 |
+| 8 | Hucuktlis Lake | 6,502 |
+| 9 | Crkvice | 4,648 |
+
+### Longest Mountain Ranges (km)
+
+_List of mountain ranges_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Mid-ocean ridge | 65,000 |
+| 2 | Ring of Fire | 40,000 |
+| 3 | Alpine-Himalayan belt | 15,000+ |
+| 4 | Great Escarpment (S. Africa) | 5,000 |
+| 5 | Rocky Mountains | 4,830 |
+| 6 | Great Dividing Range | 3,500 |
+| 7 | Transantarctic Mountains | 3,500 |
+| 8 | Kunlun Mountains | 3,000 |
+| 9 | Atlas Mountains | 2,500 |
+| 10 | Ural Mountains | 2,500 |
+| 11 | Appalachian Mountains | 2,414 |
+| 12 | Himalayas | ~2,500 |
+| 13 | Altai | 2,000 |
+| 14 | New Guinea Highlands | 1,950 |
+| 15 | Barisan Mountains | ~1,700 |
+| 16 | Carpathian Mountains | 1,700 |
+| 17 | Scandinavian Mountains | ~1,700 |
+| 18 | Verkhoyansk–Suntar-Khayata | 1,650 |
+| 19 | Coast Mountains | 1,600 |
+| 20 | Qin Mountains | 1,600 |
+
+### Most Populous Islands (millions)
+
+_List of islands by population_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Java | 156.9 |
+| 2 | Honshu | 102.6 |
+| 3 | Great Britain | 66.3 |
+| 4 | Luzon | 64.3 |
+| 5 | Sumatra | 60.8 |
+| 6 | Madagascar | 32.0 |
+| 7 | Mindanao | 27.4 |
+| 8 | Taiwan | 23.9 |
+| 9 | Salsette | 23.7 |
+| 10 | Borneo | 23.7 |
+| 11 | Hispaniola | 22.3 |
+| 12 | Sri Lanka | 22.0 |
+| 13 | Sulawesi | 20.6 |
+| 14 | New Guinea | 14.8 |
+| 15 | Kyushu | 12.3 |
+| 16 | Hainan | 10.1 |
+| 17 | Cuba | 10.1 |
+| 18 | Long Island | 8.1 |
+| 19 | Ireland | 7.0 |
+| 20 | Singapore Island | 6.0 |
+
+### Largest Bays and Gulfs (km²)
+
+_List of seas on Earth †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Gulf of Guinea | 2,350,000 |
+| 2 | Bay of Bengal | 2,172,000 |
+| 3 | Gulf of Mexico | 1,550,000 |
+| 4 | Gulf of Alaska | 1,533,000 |
+| 5 | Baffin Bay† | 689,000 |
+| 6 | Gulf of Aden† | 410,000 |
+| 7 | Gulf of Thailand† | 304,000 |
+| 8 | Gulf of Carpentaria† | 300,000 |
+| 9 | Persian Gulf† | 251,000 |
+| 10 | Bay of Biscay† | 223,000 |
+| 11 | Gulf of California† | 160,000 |
+| 12 | Gulf of Bothnia† | 117,000 |
+
+### Largest Reservoirs (km²)
+
+_List of reservoirs by surface area_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Lake Victoria | 66,400 |
+| 2 | Irkutsk Reservoir | 32,000 |
+| 3 | Lake Winnipeg | 24,420 |
+| 4 | Lake Volta | 8,500 |
+| 5 | Smallwood Reservoir | 6,527 |
+| 6 | Reindeer Lake | 6,500 |
+| 7 | Kuybyshev Reservoir | 6,450 |
+| 8 | Lake Kariba | 5,580 |
+| 9 | Bukhtarma Reservoir | 5,490 |
+| 10 | Bratsk Reservoir | 5,470 |
+| 11 | Lake Nasser | 5,200 |
+| 12 | Rybinsk Reservoir | 4,550 |
+| 13 | Caniapiscau Reservoir | 4,318 |
+| 14 | Lake Guri | 4,250 |
+| 15 | Sobradinho Reservoir | 4,225 |
+| 16 | Volgograd Reservoir | 3,117 |
+| 17 | Lago Tucuruí | 2,875 |
+| 18 | Robert-Bourassa Reservoir | 2,815 |
+| 19 | Tsimlyansk Reservoir | 2,702 |
+| 20 | Cahora Bassa Lake | 2,665 |
+
+### Most Spoken Native Languages (millions)
+
+_List of languages by number of native speakers_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Mandarin Chinese | 988 |
+| 2 | Spanish | 487 |
+| 3 | English | 372 |
+| 4 | Hindi | 347 |
+| 5 | Portuguese | 252 |
+| 6 | Bengali | 232 |
+| 7 | Punjabi | 156 |
+| 8 | Russian | 145 |
+| 9 | Japanese | 124 |
+| 10 | Turkish | 86 |
+| 11 | Vietnamese | 86 |
+| 12 | Yue Chinese | 85 |
+| 13 | Egyptian Arabic | 83 |
+| 14 | Wu Chinese | 83 |
+| 15 | Marathi | 83 |
+| 16 | Telugu | 83 |
+| 17 | Korean | 82 |
+| 18 | Tamil | 79 |
+| 19 | Urdu | 78 |
+| 20 | Indonesian | 78 |
+
+### Human Development Index (2025)
+
+_Human Development Index †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Iceland | 0.975 |
+| 2 | Norway | 0.973 |
+| 3 | Switzerland | 0.971 |
+| 4 | Hong Kong | 0.970 |
+| 5 | Denmark | 0.964 |
+| 6 | Germany | 0.963 |
+| 7 | Sweden | 0.962 |
+| 8 | Australia | 0.961 |
+| 9 | Netherlands | 0.960 |
+| 10 | Belgium | 0.956 |
+| 11 | Ireland† | n/a |
+| 12 | Finland | 0.950 |
+| 13 | United Arab Emirates† | n/a |
+| 14 | Singapore | 0.949 |
+| 15 | South Korea | 0.948 |
+| 16 | United Kingdom† | n/a |
+| 17 | New Zealand | 0.941 |
+| 18 | United States | 0.940 |
+| 19 | Canada | 0.938 |
+| 20 | Luxembourg† | n/a |
+
+### Inequality-adjusted HDI (2025)
+
+_Inequality-adjusted Human Development Index_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Norway | 0.930 |
+| 2 | Iceland | 0.920 |
+| 3 | Netherlands | 0.896 |
+| 4 | Switzerland | 0.895 |
+| 5 | Denmark | 0.895 |
+| 6 | Finland | 0.895 |
+| 7 | Belgium | 0.893 |
+| 8 | Ireland | 0.892 |
+| 9 | Slovenia | 0.889 |
+| 10 | Sweden | 0.888 |
+| 11 | Australia | 0.880 |
+| 12 | Germany | 0.876 |
+| 13 | United Arab Emirates | 0.874 |
+| 14 | United Kingdom | 0.873 |
+| 15 | South Korea | 0.866 |
+| 16 | Canada | 0.865 |
+| 17 | Czechia | 0.863 |
+| 18 | New Zealand | 0.862 |
+| 19 | Japan | 0.859 |
+| 20 | Austria | 0.858 |
+
+## Bottom band
+
+### Most Populous Cities (millions)
+
+_UN World Urbanization Prospects 2025_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Jakarta | 41.9 |
+| 2 | Dhaka | 36.6 |
+| 3 | Tokyo | 33.4 |
+| 4 | Delhi | 30.2 |
+| 5 | Shanghai | 29.6 |
+| 6 | Guangzhou | 27.6 |
+| 7 | Cairo | 25.6 |
+| 8 | Manila | 24.7 |
+| 9 | Kolkata | 22.5 |
+| 10 | Seoul | 22.5 |
+| 11 | Karachi | 21.4 |
+| 12 | Mumbai | 20.2 |
+| 13 | São Paulo | 19.0 |
+| 14 | Bangkok | 18.2 |
+| 15 | Mexico City | 17.7 |
+| 16 | Beijing | 17.0 |
+| 17 | Lahore | 15.2 |
+| 18 | Istanbul | 15.0 |
+| 19 | Moscow | 14.5 |
+| 20 | Ho Chi Minh City | 14.1 |
+
+### Deepest Ocean Trenches (m)
+
+_Oceanic trench_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Mariana Trench | 10,925 |
+| 2 | Tonga Trench | 10,820 |
+| 3 | Philippine Trench | 10,540 |
+| 4 | Kermadec Trench | 10,047 |
+| 5 | Izu–Bonin Trench | 9,810 |
+| 6 | Kuril–Kamchatka | 9,604 |
+| 7 | New Britain Trench | 9,140 |
+| 8 | Japan Trench | 8,412 |
+| 9 | Puerto Rico Trench | 8,376 |
+| 10 | South Sandwich (Meteor) | 8,266 |
+| 11 | Peru–Chile Trench | 8,055 |
+| 12 | Cayman Trench | 7,686 |
+| 13 | South Sandwich (Factorian) | 7,334 |
+| 14 | India Trench | 7,225 |
+| 15 | Sunda Trench | 7,192 |
+| 16 | Mauritius Trench | 6,875 |
+| 17 | Ceylon Trench | 6,400 |
+| 18 | Somalia Trench | 6,084 |
+| 19 | Madagascar Trench | 6,048 |
+| 20 | Puerto Rico (Rio Bermuda) | 5,625 |
+
+### Tallest Buildings (m)
+
+_List of tallest buildings_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Burj Khalifa | 828 |
+| 2 | Merdeka Maybank Tower | 678.9 |
+| 3 | Shanghai Tower | 632 |
+| 4 | Mecca Royal Clock Tower | 601 |
+| 5 | Ping An Finance Centre | 599.1 |
+| 6 | Lotte World Tower | 554.5 |
+| 7 | One World Trade Center | 541.3 |
+| 8 | Guangzhou CTF Finance | 530 |
+| 9 | Tianjin CTF Finance† | 530.4 |
+| 10 | CITIC Tower | 527.7 |
+| 11 | Taipei 101 | 508 |
+| 12 | Shanghai World Financial | 492 |
+| 13 | International Commerce Centre | 484 |
+| 14 | Wuhan Greenland Center | 475.6 |
+| 15 | Central Park Tower | 472.4 |
+| 16 | Lakhta Center | 462 |
+| 17 | Landmark 81 | 461.2 |
+| 18 | International Land-Sea Center | 458 |
+| 19 | The Exchange 106 | 453.6 |
+| 20 | Changsha IFS T1 | 452.1 |
+
+### Deepest Lakes (m)
+
+_List of lakes by depth_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Lake Baikal | 1,642 |
+| 2 | Lake Tanganyika | 1,470 |
+| 3 | Caspian Sea | 1,025 |
+| 4 | Vostok† | ~900 |
+| 5 | Viedma† | ~900 |
+| 6 | O'Higgins–San Martín† | 799 |
+| 7 | Argentino† | 719 |
+| 8 | Lake Malawi | 706 |
+| 9 | Issyk-Kul | 668 |
+| 10 | Great Slave Lake | 614 |
+| 11 | Crater Lake | 594 |
+| 12 | Lake Matano | 590 |
+| 13 | General Carrera–Buenos Aires† | 586 |
+| 14 | Hornindalsvatnet | 514 |
+| 15 | Quesnel† | 511 |
+| 16 | Sarez† | 505 |
+| 17 | Lake Toba | 505 |
+| 18 | Lake Tahoe | 501 |
+| 19 | Salvatnet† | 482 |
+| 20 | Lake Kivu | 480 |
+
+### Highest Capital Cities (m)
+
+_List of capital cities by elevation_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | La Paz | 3,640 |
+| 2 | Quito | 2,850 |
+| 3 | Sucre | 2,790 |
+| 4 | Bogotá | 2,625 |
+| 5 | Addis Ababa | 2,355 |
+| 6 | Thimphu | 2,334 |
+| 7 | Asmara | 2,325 |
+| 8 | Sanaa | 2,250 |
+| 9 | Mexico City | 2,240 |
+| 10 | Nairobi | 1,795 |
+| 11 | Kabul | 1,790 |
+| 12 | Windhoek | 1,721 |
+| 13 | Maseru | 1,673 |
+| 14 | Kigali | 1,567 |
+| 15 | Guatemala City | 1,529 |
+| 16 | Gitega | 1,504 |
+| 17 | Harare | 1,483 |
+| 18 | Tehran | 1,400 |
+| 19 | Kathmandu | 1,400 |
+| 20 | Ulaanbaatar | 1,350 |
+
+### Most Visited Countries (million arrivals)
+
+_World Tourism rankings †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | France | 102.0 |
+| 2 | Spain | 93.8 |
+| 3 | United States | 72.4 |
+| 4 | Türkiye | 60.6 |
+| 5 | Italy | 57.7 |
+| 6 | Mexico | 45.0 |
+| 7 | United Kingdom | 41.8 |
+| 8 | Germany | 37.5 |
+| 9 | Japan | 36.9 |
+| 10 | Greece | 36.0 |
+| 11 | Thailand† | 35.5 |
+| 12 | Austria† | 31.0 |
+| 13 | Hungary† | 23.5 |
+| 14 | Netherlands† | 21.0 |
+| 15 | Croatia† | 21.0 |
+
+### Longest Coastlines (km)
+
+_Coastline †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Canada | 265,523 |
+| 2 | United States | 133,312 |
+| 3 | Russia | 110,310 |
+| 4 | Indonesia | 95,181 |
+| 5 | Chile | 78,563 |
+| 6 | Australia | 66,530 |
+| 7 | Norway | 53,199 |
+| 8 | Philippines | 33,900 |
+| 9 | Brazil | 33,379 |
+| 10 | Finland | 31,119 |
+| 11 | China | 30,017 |
+| 12 | Japan | 29,020 |
+| 13 | Sweden | 26,384 |
+| 14 | Mexico | 23,761 |
+| 15 | Papua New Guinea | 20,197 |
+| 16 | United Kingdom | 19,717 |
+| 17 | New Zealand | 17,209 |
+| 18 | India | 17,181 |
+| 19 | Greece | 15,147 |
+| 20 | Myanmar | 14,708 |
+
+### Largest Religions (billions)
+
+_List of religious populations_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Christianity | 2.27 |
+| 2 | Islam | 2.02 |
+| 3 | Unaffiliated (irreligion) | 1.91 |
+| 4 | Hinduism | 1.18 |
+| 5 | Buddhism | 0.32 |
+| 6 | Other religions | 0.17 |
+| 7 | Judaism | 0.01 |
+
+### Highest Volcanoes (m)
+
+_List of volcanoes by elevation_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Ojos del Salado | 6,893 |
+| 2 | Monte Pissis | 6,793 |
+| 3 | Nevado Tres Cruces | 6,748 |
+| 4 | Llullaillaco | 6,739 |
+| 5 | Tipas | 6,660 |
+| 6 | Nevado Tres Cruces Central | 6,629 |
+| 7 | Incahuasi | 6,621 |
+| 8 | Tupungato | 6,570 |
+| 9 | Nevado Sajama | 6,542 |
+| 10 | Coropuna | 6,425 |
+| 11 | Cerro El Cóndor | 6,414 |
+| 12 | Antofalla | 6,409 |
+| 13 | Parinacota | 6,348 |
+| 14 | Ampato | 6,288 |
+| 15 | Chimborazo | 6,267 |
+| 16 | Los Patos | 6,239 |
+| 17 | Pular | 6,233 |
+| 18 | Cerro Solo | 6,190 |
+| 19 | Aucanquilcha | 6,176 |
+| 20 | San Pedro | 6,145 |
+
+### Largest Stadiums (capacity)
+
+_List of stadiums by capacity_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Narendra Modi Stadium | 132,000 |
+| 2 | Rungrado 1st of May | 113,281 |
+| 3 | Michigan Stadium | 107,601 |
+| 4 | Beaver Stadium | 106,572 |
+| 5 | Ohio Stadium | 102,780 |
+| 6 | Kyle Field | 102,733 |
+| 7 | Tiger Stadium | 102,321 |
+| 8 | Neyland Stadium | 101,915 |
+| 9 | Darrell K Royal–Texas Memorial | 100,119 |
+| 10 | Bryant–Denny Stadium | 100,077 |
+| 11 | Melbourne Cricket Ground | 100,024 |
+| 12 | Camp Nou | 99,354 |
+| 13 | FNB Stadium | 94,736 |
+| 14 | Misr Stadium | 93,940 |
+| 15 | Sanford Stadium | 93,033 |
+| 16 | Cotton Bowl | 92,100 |
+| 17 | Wembley Stadium | 90,000 |
+| 18 | Rose Bowl | 89,702 |
+| 19 | Lusail Stadium | 88,966 |
+| 20 | Ben Hill Griffin Stadium | 88,548 |
+
+### Longest Caves (km)
+
+_List of longest caves_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Mammoth Cave | 685.6 |
+| 2 | Sistema Ox Bel Ha | 541.7 |
+| 3 | Shuanghedong Cave | 481.5 |
+| 4 | Sistema Sac Actun | 387.1 |
+| 5 | Jewel Cave | 354.6 |
+| 6 | Wind Cave | 270.4 |
+| 7 | Clearwater Cave System | 268.6 |
+| 8 | Optymistychna Cave | 264.5 |
+| 9 | Lechuguilla Cave | 244.7 |
+| 10 | Sistema del Alto Tejuelo | 223.0 |
+| 11 | Fisher Ridge Cave System | 215.9 |
+| 12 | Hölloch | 213.2 |
+| 13 | Siebenhengste-Hohgant | 164.5 |
+| 14 | Schönberg Cave System | 159.6 |
+| 15 | Mortillano system | 148.6 |
+| 16 | Priest's Grotto | 142.1 |
+| 17 | Schwarzmooskogel | 141.4 |
+| 18 | Marosakabe cave system | 132 |
+| 19 | Réseau Félix Trombe | 127.6 |
+| 20 | Bullita Cave | 123 |
+
+### Largest Power Plants (MW)
+
+_List of largest power stations_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Three Gorges | 22,500 |
+| 2 | Gonghe Talatan | 21,000 |
+| 3 | Ningdong | 18,000 |
+| 4 | Baihetan | 16,000 |
+| 5 | Itaipu | 14,000 |
+| 6 | Xiluodu | 13,860 |
+| 7 | Belo Monte | 11,233 |
+| 8 | Guri | 10,235 |
+| 9 | Wudongde | 10,200 |
+| 10 | Jebel Ali | 8,695 |
+| 11 | Tucuruí | 8,370 |
+| 12 | Jiuquan (Gansu) | 7,965 |
+| 13 | Xiangjiaba | 7,798 |
+| 14 | Robert-Bourassa | 7,722 |
+| 15 | Kori | 7,489 |
+| 16 | Hanul | 7,268 |
+| 17 | Grand Coulee | 6,809 |
+| 18 | Tuoketuo | 6,720 |
+| 19 | Bruce | 6,610 |
+| 20 | Longtan | 6,426 |
+
+### Largest Salt Flats (km²)
+
+_from memory †_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Salar de Uyuni | 10,582 |
+| 2 | Lake Eyre | 9,500 |
+| 3 | Chott el Djerid | 5,000 |
+| 4 | Makgadikgadi | 4,500 |
+| 5 | Salar de Atacama | 3,000 |
+
+### Tallest Trees (m)
+
+_List of tallest trees_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Hyperion (Coast redwood) | 116.2 |
+| 2 | South Tibetan Cypress No. I | 102.3 |
+| 3 | Sitka spruce | 100.2 |
+| 4 | Coast Douglas-fir | 99.5 |
+| 5 | Menara (Yellow meranti) | 97.6 |
+| 6 | Giant sequoia | 96.4 |
+| 7 | Centurion (Mountain ash) | 96.0 |
+| 8 | Mother and Daughter (Southern blue gum) | 92.0 |
+| 9 | White Knight (Manna gum) | 91.3 |
+| 10 | Goat Marsh Giant (Noble fir) | 89.9 |
+| 11 | Dinizia excelsa | 88.5 |
+| 12 | Princess Picabella (Brown top stringbark) | 88.5 |
+| 13 | Alpine ash | 87.9 |
+| 14 | Pontianak Putih Cantik (Mengaris) | 85.8 |
+| 15 | Mountain grey gum | 85.0 |
+| 16 | Stewart Karri (Karri) | 85.0 |
+| 17 | Shorea argentifolia | 84.9 |
+| 18 | Shorea superba | 84.4 |
+| 19 | Shining gum | 84.3 |
+| 20 | Heaven Sword (Taiwania) | 84.1 |
+
+### GDP, IMF 2026 (million US$)
+
+_List of countries by GDP (nominal)_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | United States | 32,642,373 |
+| 2 | China | 21,546,403 |
+| 3 | Germany | 5,471,299 |
+| 4 | Japan | 4,341,986 |
+| 5 | United Kingdom | 4,268,446 |
+| 6 | India | 4,060,207 |
+| 7 | France | 3,554,155 |
+| 8 | Russia | 2,861,156 |
+| 9 | Italy | 2,701,737 |
+| 10 | Brazil | 2,654,761 |
+| 11 | Canada | 2,490,256 |
+| 12 | South Korea | 2,245,847 |
+| 13 | Mexico | 2,176,236 |
+| 14 | Australia | 2,110,657 |
+| 15 | Spain | 2,085,276 |
+| 16 | Turkey | 1,817,987 |
+| 17 | Indonesia | 1,479,954 |
+| 18 | Netherlands | 1,423,856 |
+| 19 | Saudi Arabia | 1,343,346 |
+| 20 | Switzerland | 1,135,739 |
+
+### GDP per Capita (US$)
+
+_List of countries by GDP (nominal) per capita_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Monaco | 312,317 |
+| 2 | Liechtenstein (2024) | 220,167 |
+| 3 | Luxembourg | 147,252 |
+| 4 | Bermuda | 145,922 |
+| 5 | Ireland | 131,593 |
+| 6 | Switzerland | 114,769 |
+| 7 | Cayman Islands | 107,017 |
+| 8 | Singapore | 98,814 |
+| 9 | Iceland | 98,324 |
+| 10 | Norway | 94,594 |
+| 11 | United States | 90,027 |
+| 12 | Isle of Man (2023) | 90,015 |
+| 13 | Faroe Islands | 81,150 |
+| 14 | Denmark | 76,970 |
+| 15 | Macau | 75,902 |
+| 16 | Channel Islands (2023) | 74,586 |
+| 17 | Netherlands | 73,684 |
+| 18 | Australia | 65,130 |
+| 19 | Israel | 60,337 |
+| 20 | San Marino (2023) | 59,871 |
+
+### Tectonic Plates (million km²)
+
+_List of tectonic plates_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Pacific | 103.3 |
+| 2 | North American | 75.9 |
+| 3 | Eurasian | 67.8 |
+| 4 | African | 61.3 |
+| 5 | Antarctic | 60.9 |
+| 6 | Indo-Australian | 58.9 |
+| 7 | Australian | 47.0 |
+| 8 | South American | 43.6 |
+| 9 | Somali | 16.7 |
+| 10 | Nazca | 15.6 |
+| 11 | Indian | 11.9 |
+| 12 | Philippine Sea | 5.5 |
+| 13 | Arabian | 5.0 |
+| 14 | Caribbean | 3.3 |
+| 15 | Cocos | 2.9 |
+| 16 | Caroline | 1.7 |
+| 17 | Scotia | 1.6 |
+| 18 | Burma | 1.1 |
+| 19 | New Hebrides | 1.1 |
+| 20 | Juan de Fuca | 0.25 |
+
+## Source map (bottom right card)
+
+### Most Populous Countries
+
+_Worldometer 2026_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | India | 1,476,625,576 |
+| 2 | China | 1,412,914,089 |
+| 3 | United States | 349,035,494 |
+| 4 | Indonesia | 287,886,782 |
+| 5 | Pakistan | 259,299,792 |
+| 6 | Nigeria | 242,431,832 |
+| 7 | Brazil | 213,562,666 |
+| 8 | Bangladesh | 177,818,044 |
+| 9 | Russia | 143,394,458 |
+| 10 | Ethiopia | 138,902,185 |
+| 11 | Mexico | 132,997,658 |
+| 12 | Japan | 122,427,731 |
+| 13 | Egypt | 120,101,175 |
+| 14 | Philippines | 117,724,472 |
+| 15 | DR Congo | 116,452,162 |
+| 16 | Vietnam | 102,177,431 |
+| 17 | Iran | 93,168,497 |
+| 18 | Türkiye | 87,926,082 |
+| 19 | Germany | 83,644,258 |
+| 20 | Tanzania | 72,563,780 |
