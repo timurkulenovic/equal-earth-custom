@@ -4713,7 +4713,7 @@
     {
       "band": "bottom",
       "title": "G20 (with G7)",
-      "source": "G20; G7 (African Union not listed)",
+      "source": "G20; G7",
       "rows": [
         [
           "Canada",
@@ -4792,7 +4792,7 @@
           "G20"
         ],
         [
-          "European Union",
+          "European Union / African Union",
           "G7 / G20"
         ]
       ]
