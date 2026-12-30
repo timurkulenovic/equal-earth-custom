@@ -30,7 +30,7 @@ I_REG = face('Regular')
 I_BOLD = face('Bold')
 I_ITAL = face('Italic')
 
-# All table content lives in tables/tables.json (single source). Edit that file, then re-run.
+# All table content lives in tables/tables.json (single source); cards.html is generated from it.
 import json
 DATA = json.load(open(os.path.join(ROOT, 'tables', 'tables.json'), encoding='utf-8'))['tables']
 _TOP_ALL = [(t['title'], t['source'], [tuple(r) for r in t['rows']]) for t in DATA if t['band'] == 'top']
@@ -253,30 +253,6 @@ print('saved', OUT, canvas.size, 'top', len(TOP), 'bottom', len(BOTTOM))
 for t, _, rows in TOP + BOTTOM:
     if len(rows) != 20:
         print('short:', t, len(rows))
-
-def write_tables_md(path):
-    lines = ['# Tables on the Equal Earth map', '',
-             'Generated from `tables/tables.json` by `stats_panels.py`. Edit `tables/tables.json`, then re-run the script.', '',
-             '**Key:** † = value not verified on the page, or missing from it.', '']
-    groups = [('Top band', [t for t in DATA if t['band'] == 'top']),
-              ('Population card (bottom right)', [t for t in DATA if t['band'] == 'population']),
-              ('Area card (top right)', [t for t in DATA if t['band'] == 'area-map']),
-              ('Bottom band', [t for t in DATA if t['band'] == 'bottom']),
-              ('Source map (bottom right card)', [t for t in DATA if t['band'] == 'source-map']),
-              ('Source map (bottom left card)', [t for t in DATA if t['band'] == 'source-map-area'])]
-    for heading, items in groups:
-        lines += [f'## {heading}', '']
-        for t in items:
-            lines += [f"### {t['title']}", '', f"_{t['source']}_", '',
-                      '| # | Name | Value |', '|---|---|---|']
-            for i, (name, val) in enumerate(t['rows'], 1):
-                lines.append(f'| {i} | {name} | {val} |')
-            lines.append('')
-    open(path, 'w', encoding='utf-8').write('\n'.join(lines))
-
-
-write_tables_md(os.path.join(ROOT, 'tables', 'TABLES.md'))
-
 
 def write_cards_html(path):
     import html

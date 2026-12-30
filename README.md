@@ -10,7 +10,7 @@ Click the image for the full-size version (`output/output-map.jpg`).
 
 - `input/` – source map
 - `output/` – rendered map (`output-map.jpg`) and its README preview (`output-map-small.jpg`)
-- `tables/` – `tables.json` (all data and sources), `TABLES.md` (every table as Markdown), `cards.html` (every card as HTML)
+- `tables/` – `tables.json` (all data and sources, the single source), `cards.html` (generated from it)
 - `code/` – `stats_panels.py`, the script that builds everything
 
 ## Run
