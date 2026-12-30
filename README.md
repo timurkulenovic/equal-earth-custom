@@ -1,17 +1,17 @@
 # Equal Earth – Countries of the World
 
-The map is generated from `input-map.jpg` (Equal Earth projection) by `code/stats_panels.py`, which adds stat cards around the map and redraws the source's own cards.
+The map is generated from `input/input-map.jpg` (Equal Earth projection) by `code/stats_panels.py`, which adds stat cards around the map.
 
-![Output map](output-map.jpg)
+[![Output map](output/output-map-small.jpg)](output/output-map.jpg)
 
-## Files
+Click the image for the full-size version (`output/output-map.jpg`).
 
-- `code/stats_panels.py` – builds `output-map.jpg`, `TABLES.md` and `cards.html`
-- `tables.json` – all table data and sources
-- `input-map.jpg` – source map
-- `output-map.jpg` – rendered map with cards
-- `TABLES.md` – every table as Markdown
-- `cards.html` – every card as HTML
+## Folders
+
+- `input/` – source map
+- `output/` – rendered map (`output-map.jpg`) and its README preview (`output-map-small.jpg`)
+- `tables/` – `tables.json` (all data and sources), `TABLES.md` (every table as Markdown), `cards.html` (every card as HTML)
+- `code/` – `stats_panels.py`, the script that builds everything
 
 ## Run
 

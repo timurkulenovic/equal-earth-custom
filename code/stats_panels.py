@@ -4,8 +4,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root; script lives in code/
-SRC = os.path.join(ROOT, 'input-map.jpg')
-OUT = os.path.join(ROOT, 'output-map.jpg')
+SRC = os.path.join(ROOT, 'input', 'input-map.jpg')
+OUT = os.path.join(ROOT, 'output', 'output-map.jpg')
 
 # Colours copied from the original map's stat cards
 BG = (238, 232, 218)      # card and background are the same cream
@@ -30,9 +30,9 @@ I_REG = face('Regular')
 I_BOLD = face('Bold')
 I_ITAL = face('Italic')
 
-# All table content lives in tables.json (single source). Edit that file, then re-run.
+# All table content lives in tables/tables.json (single source). Edit that file, then re-run.
 import json
-DATA = json.load(open(os.path.join(ROOT, 'tables.json'), encoding='utf-8'))['tables']
+DATA = json.load(open(os.path.join(ROOT, 'tables', 'tables.json'), encoding='utf-8'))['tables']
 _TOP_ALL = [(t['title'], t['source'], [tuple(r) for r in t['rows']]) for t in DATA if t['band'] == 'top']
 # Cards with fewer than 20 rows go last, so they sit in the top-right corner
 TOP = [c for c in _TOP_ALL if len(c[2]) >= 20] + [c for c in _TOP_ALL if len(c[2]) < 20]
@@ -246,6 +246,9 @@ draw_grid_card(canvas, AREA_X, AREA_Y, AREA_W, AREA_H, AREA_ALL['title'], AREA_A
                AREA_ROWS, AREA_COLS, AREA_PER, fsize=22)
 
 canvas.save(OUT, quality=97, subsampling=0, dpi=(350, 350))
+# Small preview for the README, next to the full-size map
+SMALL = os.path.join(os.path.dirname(OUT), 'output-map-small.jpg')
+canvas.resize((2000, round(2000 * canvas.height / canvas.width)), Image.LANCZOS).save(SMALL, quality=92)
 print('saved', OUT, canvas.size, 'top', len(TOP), 'bottom', len(BOTTOM))
 for t, _, rows in TOP + BOTTOM:
     if len(rows) != 20:
@@ -253,7 +256,7 @@ for t, _, rows in TOP + BOTTOM:
 
 def write_tables_md(path):
     lines = ['# Tables on the Equal Earth map', '',
-             'Generated from `tables.json` by `stats_panels.py`. Edit `tables.json`, then re-run the script.', '',
+             'Generated from `tables/tables.json` by `stats_panels.py`. Edit `tables/tables.json`, then re-run the script.', '',
              '**Key:** † = value not verified on the page, or missing from it.', '']
     groups = [('Top band', [t for t in DATA if t['band'] == 'top']),
               ('Population card (bottom right)', [t for t in DATA if t['band'] == 'population']),
@@ -272,7 +275,7 @@ def write_tables_md(path):
     open(path, 'w', encoding='utf-8').write('\n'.join(lines))
 
 
-write_tables_md(os.path.join(ROOT, 'TABLES.md'))
+write_tables_md(os.path.join(ROOT, 'tables', 'TABLES.md'))
 
 
 def write_cards_html(path):
@@ -333,7 +336,7 @@ td.vl {{ text-align: right; font-style: italic; white-space: nowrap; }}
     open(path, 'w', encoding='utf-8').write(doc)
 
 
-write_cards_html(os.path.join(ROOT, 'cards.html'))
+write_cards_html(os.path.join(ROOT, 'tables', 'cards.html'))
 
 print('fitted texts:', len(OVERFLOWS))
 for where, text in OVERFLOWS:

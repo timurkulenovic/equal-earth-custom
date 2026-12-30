@@ -1,6 +1,6 @@
 # Tables on the Equal Earth map
 
-Generated from `tables.json` by `stats_panels.py`. Edit `tables.json`, then re-run the script.
+Generated from `tables/tables.json` by `stats_panels.py`. Edit `tables/tables.json`, then re-run the script.
 
 **Key:** † = value not verified on the page, or missing from it.
 
@@ -1241,6 +1241,33 @@ _List of tectonic plates_
 | 18 | Burma | 1.1 |
 | 19 | New Hebrides | 1.1 |
 | 20 | Juan de Fuca | 0.25 |
+
+### G20 (with G7)
+
+_G20; G7 (African Union not listed)_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Canada | G7 |
+| 2 | France | G7 |
+| 3 | Germany | G7 |
+| 4 | Italy | G7 |
+| 5 | Japan | G7 |
+| 6 | United Kingdom | G7 |
+| 7 | United States | G7 |
+| 8 | Argentina | G20 |
+| 9 | Australia | G20 |
+| 10 | Brazil | G20 |
+| 11 | China | G20 |
+| 12 | India | G20 |
+| 13 | Indonesia | G20 |
+| 14 | Mexico | G20 |
+| 15 | Russia | G20 |
+| 16 | Saudi Arabia | G20 |
+| 17 | South Africa | G20 |
+| 18 | South Korea | G20 |
+| 19 | Turkey | G20 |
+| 20 | European Union | G7 / G20 |
 
 ## Source map (bottom right card)
 

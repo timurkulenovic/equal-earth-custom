@@ -4709,6 +4709,93 @@
           "0.44"
         ]
       ]
+    },
+    {
+      "band": "bottom",
+      "title": "G20 (with G7)",
+      "source": "G20; G7 (African Union not listed)",
+      "rows": [
+        [
+          "Canada",
+          "G7"
+        ],
+        [
+          "France",
+          "G7"
+        ],
+        [
+          "Germany",
+          "G7"
+        ],
+        [
+          "Italy",
+          "G7"
+        ],
+        [
+          "Japan",
+          "G7"
+        ],
+        [
+          "United Kingdom",
+          "G7"
+        ],
+        [
+          "United States",
+          "G7"
+        ],
+        [
+          "Argentina",
+          "G20"
+        ],
+        [
+          "Australia",
+          "G20"
+        ],
+        [
+          "Brazil",
+          "G20"
+        ],
+        [
+          "China",
+          "G20"
+        ],
+        [
+          "India",
+          "G20"
+        ],
+        [
+          "Indonesia",
+          "G20"
+        ],
+        [
+          "Mexico",
+          "G20"
+        ],
+        [
+          "Russia",
+          "G20"
+        ],
+        [
+          "Saudi Arabia",
+          "G20"
+        ],
+        [
+          "South Africa",
+          "G20"
+        ],
+        [
+          "South Korea",
+          "G20"
+        ],
+        [
+          "Turkey",
+          "G20"
+        ],
+        [
+          "European Union",
+          "G7 / G20"
+        ]
+      ]
     }
   ]
 }
