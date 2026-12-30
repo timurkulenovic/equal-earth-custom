@@ -2,7 +2,7 @@
 
 Generated from `tables.json` by `stats_panels.py`. Edit `tables.json`, then re-run the script.
 
-**Key:** † = value not verified on the page, or missing from it. "from memory" in a source line = no source found yet.
+**Key:** † = value not verified on the page, or missing from it.
 
 ## Top band
 
@@ -89,7 +89,7 @@ _List of river systems by length_
 
 ### Highest Mountains (m)
 
-_List of highest mountains on Earth †_
+_List of highest mountains on Earth (1–10), List of mountains by elevation (11–20)_
 
 | # | Name | Value |
 |---|---|---|
@@ -103,16 +103,16 @@ _List of highest mountains on Earth †_
 | 8 | Manaslu | 8,163 |
 | 9 | Nanga Parbat | 8,126 |
 | 10 | Annapurna I | 8,091 |
-| 11 | Gasherbrum I† | 8,080 |
-| 12 | Broad Peak† | 8,051 |
-| 13 | Gasherbrum II† | 8,035 |
-| 14 | Shishapangma† | 8,027 |
-| 15 | Gyachung Kang† | 7,952 |
-| 16 | Gasherbrum III† | 7,946 |
-| 17 | Annapurna II† | 7,937 |
-| 18 | Gasherbrum IV† | 7,932 |
-| 19 | Himalchuli† | 7,893 |
-| 20 | Distaghil Sar† | 7,884 |
+| 11 | Aconcagua | 6,961 |
+| 12 | Ojos del Salado | 6,891 |
+| 13 | Monte Pissis | 6,795 |
+| 14 | Huascarán Sur | 6,768 |
+| 15 | Cerro Bonete | 6,759 |
+| 16 | Nevado Tres Cruces | 6,749 |
+| 17 | Llullaillaco | 6,739 |
+| 18 | Mercedario | 6,720 |
+| 19 | Huascarán Norte | 6,655 |
+| 20 | Yerupajá | 6,635 |
 
 ### Largest Deserts (km²)
 
@@ -197,46 +197,30 @@ _List of seas on Earth_
 
 ### Highest Waterfalls (m)
 
-_List of waterfalls †_
+_List of waterfalls by height_
 
 | # | Name | Value |
 |---|---|---|
 | 1 | Angel Falls | 979 |
-| 2 | Tugela Falls | 948 |
-| 3 | Tres Hermanas† | 914 |
-| 4 | Olo'upena† | 900 |
-| 5 | Vinnufossen† | 860 |
-| 6 | Pu'uka'oku† | 840 |
-| 7 | Browne Falls† | 836 |
-| 8 | Ramnefjellsfossen† | 818 |
-| 9 | Waihīlau† | 793 |
-| 10 | Colonial Creek† | 788 |
-| 11 | Mongefossen† | 773 |
-| 12 | Mutarazi† | 762 |
-| 13 | Kjelfossen† | 755 |
-| 14 | Yosemite Falls† | 739 |
-| 15 | Kjeragfossen† | 715 |
-| 16 | Kadamaian† | 700 |
-| 17 | Seahpo Peak† | 670 |
-| 18 | Sulphide Creek† | 665 |
-| 19 | Jiao Lung† | 600 |
-| 20 | Sutherland Falls | 580 |
-
-### Wettest Places (mm/yr)
-
-_Rain_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | Lloró | 13,299 |
-| 2 | Mile 50 | 12,144 |
-| 3 | Mawsynram | 11,872 |
-| 4 | Debundscha | 10,287 |
-| 5 | Big Bog | 10,269 |
-| 6 | Quibdó | 8,992 |
-| 7 | Mount Bellenden Ker | 8,636 |
-| 8 | Hucuktlis Lake | 6,502 |
-| 9 | Crkvice | 4,648 |
+| 2 | Tugela Falls | 947 |
+| 3 | Tres Hermanas Falls | 914 |
+| 4 | Olo'upena Falls | 900 |
+| 5 | Yumbilla Falls | 896 |
+| 6 | Skorga | 875 |
+| 7 | Balåifossen | 850 |
+| 8 | Vinnufossen | 845 |
+| 9 | Mattenbachfall | 840 |
+| 10 | Pu'uka'oku Falls | 840 |
+| 11 | James Bruce Falls | 840 |
+| 12 | Browne Falls | 836 |
+| 13 | Strupenfossen | 820 |
+| 14 | Ramnefjellsfossen | 818 |
+| 15 | Waihilau Falls | 792 |
+| 16 | Colonial Creek Falls | 788 |
+| 17 | Mongefossen | 773 |
+| 18 | Gocta Cataracts | 771 |
+| 19 | Mutarazi Falls | 762 |
+| 20 | Kjelfossen | 755 |
 
 ### Longest Mountain Ranges (km)
 
@@ -291,25 +275,6 @@ _List of islands by population_
 | 18 | Long Island | 8.1 |
 | 19 | Ireland | 7.0 |
 | 20 | Singapore Island | 6.0 |
-
-### Largest Bays and Gulfs (km²)
-
-_List of seas on Earth †_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | Gulf of Guinea | 2,350,000 |
-| 2 | Bay of Bengal | 2,172,000 |
-| 3 | Gulf of Mexico | 1,550,000 |
-| 4 | Gulf of Alaska | 1,533,000 |
-| 5 | Baffin Bay† | 689,000 |
-| 6 | Gulf of Aden† | 410,000 |
-| 7 | Gulf of Thailand† | 304,000 |
-| 8 | Gulf of Carpentaria† | 300,000 |
-| 9 | Persian Gulf† | 251,000 |
-| 10 | Bay of Biscay† | 223,000 |
-| 11 | Gulf of California† | 160,000 |
-| 12 | Gulf of Bothnia† | 117,000 |
 
 ### Largest Reservoirs (km²)
 
@@ -367,7 +332,7 @@ _List of languages by number of native speakers_
 
 ### Human Development Index (2025)
 
-_Human Development Index †_
+_List of countries by Human Development Index †_
 
 | # | Name | Value |
 |---|---|---|
@@ -381,16 +346,16 @@ _Human Development Index †_
 | 8 | Australia | 0.961 |
 | 9 | Netherlands | 0.960 |
 | 10 | Belgium | 0.956 |
-| 11 | Ireland† | n/a |
+| 11 | Ireland | n/a† |
 | 12 | Finland | 0.950 |
-| 13 | United Arab Emirates† | n/a |
+| 13 | United Arab Emirates | n/a† |
 | 14 | Singapore | 0.949 |
 | 15 | South Korea | 0.948 |
-| 16 | United Kingdom† | n/a |
+| 16 | United Kingdom | n/a† |
 | 17 | New Zealand | 0.941 |
 | 18 | United States | 0.940 |
 | 19 | Canada | 0.938 |
-| 20 | Luxembourg† | n/a |
+| 20 | Luxembourg | n/a† |
 
 ### Inequality-adjusted HDI (2025)
 
@@ -418,6 +383,538 @@ _Inequality-adjusted Human Development Index_
 | 18 | New Zealand | 0.862 |
 | 19 | Japan | 0.859 |
 | 20 | Austria | 0.858 |
+
+## Population card (bottom right)
+
+### Population of All Countries
+
+_List of countries and dependencies by population_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | India | 1,429,404,000 |
+| 2 | China | 1,404,890,000 |
+| 3 | United States | 342,294,771 |
+| 4 | Indonesia | 290,125,073 |
+| 5 | Pakistan | 241,499,431 |
+| 6 | Nigeria | 223,800,000 |
+| 7 | Brazil | 214,211,951 |
+| 8 | Bangladesh | 169,828,911 |
+| 9 | Russia | 146,028,325 |
+| 10 | Mexico | 131,231,919 |
+| 11 | Japan | 122,430,000 |
+| 12 | Democratic Republic of the Congo | 116,452,162 |
+| 13 | Philippines | 114,849,400 |
+| 14 | Ethiopia | 111,652,998 |
+| 15 | Egypt | 108,613,296 |
+| 16 | Vietnam | 102,300,000 |
+| 17 | Iran | 87,134,000 |
+| 18 | Turkey | 86,502,286 |
+| 19 | Germany | 83,298,787 |
+| 20 | Thailand | 70,250,751 |
+| 21 | Tanzania | 70,038,850 |
+| 22 | United Kingdom | 69,564,000 |
+| 23 | France | 69,081,996 |
+| 24 | South Africa | 63,522,380 |
+| 25 | Italy | 58,946,570 |
+| 26 | Kenya | 54,227,015 |
+| 27 | Colombia | 53,399,171 |
+| 28 | Sudan | 53,282,719 |
+| 29 | Myanmar | 51,375,327 |
+| 30 | South Korea | 51,088,284 |
+| 31 | Spain | 49,935,642 |
+| 32 | Algeria | 47,400,000 |
+| 33 | Argentina | 46,466,688 |
+| 34 | Iraq | 46,118,793 |
+| 35 | Uganda | 45,905,417 |
+| 36 | Afghanistan | 43,844,000 |
+| 37 | Canada | 41,859,936 |
+| 38 | Uzbekistan | 39,047,321 |
+| 39 | Angola | 38,778,554 |
+| 40 | Morocco | 37,254,695 |
+| 41 | Poland | 37,212,000 |
+| 42 | Saudi Arabia | 35,300,280 |
+| 43 | Mozambique | 34,958,973 |
+| 44 | Malaysia | 34,389,400 |
+| 45 | Ghana | 34,378,768 |
+| 46 | Peru | 34,157,732 |
+| 47 | Ivory Coast | 33,293,101 |
+| 48 | Yemen | 32,684,503 |
+| 49 | Madagascar | 32,658,977 |
+| 50 | Nepal | 30,034,040 |
+| 51 | Cameroon | 29,442,327 |
+| 52 | Venezuela | 28,633,711 |
+| 53 | Ukraine | 28,500,000 |
+| 54 | Australia | 27,990,860 |
+| 55 | Niger | 27,522,750 |
+| 56 | Syria | 26,472,497 |
+| 57 | North Korea | 25,950,000 |
+| 58 | Burkina Faso | 24,736,828 |
+| 59 | Mali | 23,929,000 |
+| 60 | Taiwan | 23,204,000 |
+| 61 | Zambia | 23,003,214 |
+| 62 | Sri Lanka | 21,778,000 |
+| 63 | Malawi | 21,201,635 |
+| 64 | Kazakhstan | 20,633,529 |
+| 65 | Somalia | 20,305,907 |
+| 66 | Chile | 20,150,948 |
+| 67 | Chad | 20,031,602 |
+| 68 | Senegal | 19,575,061 |
+| 69 | Romania | 19,041,322 |
+| 70 | Guatemala | 18,312,373 |
+| 71 | Ecuador | 18,243,816 |
+| 72 | Netherlands | 18,192,693 |
+| 73 | Cambodia | 17,816,143 |
+| 74 | Guinea | 17,521,167 |
+| 75 | Zimbabwe | 16,175,966 |
+| 76 | South Sudan | 15,786,898 |
+| 77 | Rwanda | 14,418,145 |
+| 78 | Benin | 13,551,992 |
+| 79 | Burundi | 12,332,788 |
+| 80 | United Arab Emirates | 12,063,953 |
+| 81 | Tunisia | 11,992,843 |
+| 82 | Belgium | 11,956,868 |
+| 83 | Jordan | 11,937,000 |
+| 84 | Haiti | 11,867,032 |
+| 85 | Portugal | 11,424,031 |
+| 86 | Bolivia | 11,365,333 |
+| 87 | Czech Republic | 10,901,776 |
+| 88 | Dominican Republic | 10,771,504 |
+| 89 | Tajikistan | 10,721,000 |
+| 90 | Sweden | 10,623,148 |
+| 91 | Greece | 10,366,742 |
+| 92 | Israel | 10,323,000 |
+| 93 | Azerbaijan | 10,273,450 |
+| 94 | Honduras | 10,186,738 |
+| 95 | Papua New Guinea | 10,185,363 |
+| 96 | Hungary | 9,488,428 |
+| 97 | Cuba | 9,434,593 |
+| 98 | Libya | 9,328,631 |
+| 99 | Sierra Leone | 9,270,700 |
+| 100 | Austria | 9,228,795 |
+| 101 | Switzerland | 9,175,991 |
+| 102 | Belarus | 9,056,080 |
+| 103 | Togo | 8,095,498 |
+| 104 | Laos | 7,745,000 |
+| 105 | Hong Kong (China) | 7,518,300 |
+| 106 | Kyrgyzstan | 7,404,300 |
+| 107 | Turkmenistan | 7,057,841 |
+| 108 | Nicaragua | 6,874,748 |
+| 109 | Serbia | 6,532,019 |
+| 110 | Central African Republic | 6,470,307 |
+| 111 | Bulgaria | 6,423,207 |
+| 112 | Singapore | 6,208,500 |
+| 113 | Republic of the Congo | 6,142,180 |
+| 114 | Paraguay | 6,109,644 |
+| 115 | Denmark | 6,047,010 |
+| 116 | El Salvador | 6,029,976 |
+| 117 | Lebanon | 5,897,467 |
+| 118 | Finland | 5,664,457 |
+| 119 | Norway | 5,646,598 |
+| 120 | Palestine | 5,557,096 |
+| 121 | Ireland | 5,525,600 |
+| 122 | Oman | 5,454,352 |
+| 123 | Slovakia | 5,401,565 |
+| 124 | New Zealand | 5,372,400 |
+| 125 | Liberia | 5,248,621 |
+| 126 | Costa Rica | 5,217,296 |
+| 127 | Mauritania | 4,927,532 |
+| 128 | Kuwait | 4,691,416 |
+| 129 | Panama | 4,064,780 |
+| 130 | Georgia | 3,941,100 |
+| 131 | Croatia | 3,874,993 |
+| 132 | Eritrea | 3,682,669 |
+| 133 | Mongolia | 3,591,120 |
+| 134 | Uruguay | 3,480,601 |
+| 135 | Bosnia and Herzegovina | 3,402,000 |
+| 136 | Qatar | 3,370,611 |
+| 137 | Puerto Rico (US) | 3,184,835 |
+| 138 | Armenia | 3,103,900 |
+| 139 | Namibia | 3,022,401 |
+| 140 | Lithuania | 2,890,874 |
+| 141 | Jamaica | 2,774,538 |
+| 142 | Botswana | 2,515,633 |
+| 143 | Gabon | 2,469,296 |
+| 144 | Gambia | 2,422,712 |
+| 145 | Moldova | 2,365,600 |
+| 146 | Albania | 2,335,930 |
+| 147 | Slovenia | 2,138,751 |
+| 148 | Lesotho | 2,116,427 |
+| 149 | Guinea-Bissau | 1,890,252 |
+| 150 | Latvia | 1,828,600 |
+| 151 | North Macedonia | 1,819,074 |
+| 152 | Equatorial Guinea | 1,727,151 |
+| 153 | Bahrain | 1,603,260 |
+| 154 | Kosovo | 1,582,322 |
+| 155 | Timor-Leste | 1,409,452 |
+| 156 | Trinidad and Tobago | 1,367,764 |
+| 157 | Estonia | 1,360,745 |
+| 158 | Mauritius | 1,240,316 |
+| 159 | Eswatini | 1,235,549 |
+| 160 | Djibouti | 1,066,809 |
+| 161 | Cyprus | 996,600 |
+| 162 | Guyana | 956,044 |
+| 163 | Comoros | 944,388 |
+| 164 | Fiji | 902,623 |
+| 165 | Bhutan | 790,718 |
+| 166 | Solomon Islands | 750,325 |
+| 167 | Luxembourg | 690,959 |
+| 168 | Macau (China) | 688,000 |
+| 169 | Montenegro | 622,902 |
+| 170 | Suriname | 616,500 |
+| 171 | Western Sahara (disputed) | 610,813 |
+| 172 | Malta | 588,254 |
+| 173 | Maldives | 515,132 |
+| 174 | Cape Verde | 491,233 |
+| 175 | Northern Cyprus | 476,214 |
+| 176 | Brunei | 458,600 |
+| 177 | Belize | 418,982 |
+| 178 | Bahamas | 398,165 |
+| 179 | Iceland | 397,710 |
+| 180 | Transnistria | 367,776 |
+| 181 | Vanuatu | 343,320 |
+| 182 | French Polynesia (France) | 279,500 |
+| 183 | New Caledonia (France) | 264,596 |
+| 184 | Barbados | 261,692 |
+| 185 | Abkhazia | 244,236 |
+| 186 | São Tomé and Príncipe | 209,607 |
+| 187 | Samoa | 205,557 |
+| 188 | Saint Lucia | 184,100 |
+| 189 | Curaçao (Netherlands) | 158,006 |
+| 190 | Guam (US) | 153,836 |
+| 191 | Seychelles | 123,565 |
+| 192 | Kiribati | 120,740 |
+| 193 | Aruba (Netherlands) | 110,625 |
+| 194 | Saint Vincent and the Grenadines | 109,296 |
+| 195 | Grenada | 109,021 |
+| 196 | Antigua and Barbuda | 106,365 |
+| 197 | Jersey (UK) | 104,540 |
+| 198 | Tonga | 100,179 |
+| 199 | Cayman Islands (UK) | 90,577 |
+| 200 | Andorra | 90,271 |
+| 201 | U.S. Virgin Islands (US) | 87,146 |
+| 202 | Isle of Man (UK) | 84,975 |
+| 203 | Micronesia | 75,817 |
+| 204 | Dominica | 65,375 |
+| 205 | Guernsey (UK) | 64,781 |
+| 206 | Bermuda (UK) | 64,055 |
+| 207 | Greenland (Denmark) | 56,853 |
+| 208 | South Ossetia | 56,520 |
+| 209 | Faroe Islands (Denmark) | 55,616 |
+| 210 | Turks and Caicos Islands (UK) | 52,299 |
+| 211 | Saint Kitts and Nevis | 51,320 |
+| 212 | American Samoa (US) | 49,710 |
+| 213 | Northern Mariana Islands (US) | 47,329 |
+| 214 | Sint Maarten (Netherlands) | 42,449 |
+| 215 | Marshall Islands | 42,418 |
+| 216 | Liechtenstein | 41,458 |
+| 217 | British Virgin Islands (UK) | 39,471 |
+| 218 | Monaco | 38,857 |
+| 219 | Gibraltar (UK) | 38,196 |
+| 220 | San Marino | 34,151 |
+| 221 | Saint Martin (France) | 31,496 |
+| 222 | Palau | 16,733 |
+| 223 | Anguilla (UK) | 16,010 |
+| 224 | Cook Islands | 15,040 |
+| 225 | Nauru | 11,680 |
+| 226 | Wallis and Futuna (France) | 11,620 |
+| 227 | Tuvalu | 10,643 |
+| 228 | Saint Barthélemy (France) | 10,562 |
+| 229 | Saint Pierre and Miquelon (France) | 5,819 |
+| 230 | Saint Helena, Ascension and Tristan da Cunha (UK) | 5,651 |
+| 231 | Montserrat (UK) | 4,386 |
+| 232 | Falkland Islands (UK) | 3,662 |
+| 233 | Tokelau (New Zealand) | 2,608 |
+| 234 | Norfolk Island (Australia) | 2,188 |
+| 235 | Christmas Island (Australia) | 1,692 |
+| 236 | Niue | 1,681 |
+| 237 | Vatican City | 882 |
+| 238 | Cocos (Keeling) Islands (Australia) | 593 |
+| 239 | Pitcairn Islands (UK) | 35 |
+
+## Area card (top right)
+
+### Countries by Total Area (km²)
+
+_List of countries and dependencies by area_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | Earth | 510,072,000 |
+| 2 | Russia | 17,098,246 |
+| 3 | Antarctica | 14,200,000 |
+| 4 | Canada | 9,984,670 |
+| 5 | China | 9,596,960 |
+| 6 | United States | 9,525,067 |
+| 7 | Brazil | 8,510,346 |
+| 8 | Australia | 7,741,220 |
+| 9 | Australian Antarctic Territory (Australia) | 5,896,500 |
+| 10 | India | 3,287,263 |
+| 11 | Argentina | 2,780,400 |
+| 12 | Kazakhstan | 2,724,910 |
+| 13 | Queen Maud Land (Norway) | 2,700,000 |
+| 14 | Algeria | 2,381,741 |
+| 15 | Democratic Republic of the Congo | 2,344,858 |
+| 16 | Kingdom of Denmark | 2,210,573 |
+| 17 | Greenland (Denmark) | 2,166,086 |
+| 18 | Saudi Arabia | 2,149,690 |
+| 19 | Mexico | 1,964,375 |
+| 20 | Indonesia | 1,904,569 |
+| 21 | Sudan | 1,878,000 |
+| 22 | Libya | 1,759,540 |
+| 23 | British Antarctic Territory (UK) | 1,709,400 |
+| 24 | Iran | 1,648,195 |
+| 25 | Marie Byrd Land (Unclaimed) | 1,610,400 |
+| 26 | Mongolia | 1,564,116 |
+| 27 | Argentine Antarctica (Argentina) | 1,461,597 |
+| 28 | Peru | 1,285,216 |
+| 29 | Chad | 1,284,000 |
+| 30 | Niger | 1,267,000 |
+| 31 | Chilean Antarctic Territory (Chile) | 1,250,268 |
+| 32 | Angola | 1,246,700 |
+| 33 | Mali | 1,240,192 |
+| 34 | South Africa | 1,219,090 |
+| 35 | Colombia | 1,138,910 |
+| 36 | Ethiopia | 1,104,300 |
+| 37 | Bolivia | 1,098,581 |
+| 38 | Mauritania | 1,030,700 |
+| 39 | Egypt | 1,001,450 |
+| 40 | Tanzania | 947,303 |
+| 41 | Nigeria | 923,768 |
+| 42 | Venezuela | 912,050 |
+| 43 | Pakistan | 882,363 |
+| 44 | Namibia | 824,292 |
+| 45 | Mozambique | 799,380 |
+| 46 | Turkey | 783,562 |
+| 47 | Chile | 756,102 |
+| 48 | Zambia | 752,612 |
+| 49 | Myanmar | 676,578 |
+| 50 | Afghanistan | 652,864 |
+| 51 | South Sudan | 644,329 |
+| 52 | France | 643,801 |
+| 53 | Somalia | 637,657 |
+| 54 | Central African Republic | 622,984 |
+| 55 | Ukraine | 603,550 |
+| 56 | Madagascar | 587,041 |
+| 57 | Botswana | 582,000 |
+| 58 | Kenya | 580,367 |
+| 59 | France (metropolitan) | 551,500 |
+| 60 | Thailand | 513,120 |
+| 61 | Spain | 505,370 |
+| 62 | Turkmenistan | 488,100 |
+| 63 | Cameroon | 475,650 |
+| 64 | Papua New Guinea | 462,840 |
+| 65 | Yemen | 455,503 |
+| 66 | Sweden | 450,295 |
+| 67 | Ross Dependency (New Zealand) | 450,000 |
+| 68 | Uzbekistan | 447,400 |
+| 69 | Morocco | 446,550 |
+| 70 | Iraq | 438,317 |
+| 71 | Paraguay | 406,752 |
+| 72 | Zimbabwe | 390,757 |
+| 73 | Norway | 386,224 |
+| 74 | Japan | 377,915 |
+| 75 | Germany | 357,581 |
+| 76 | Adélie Land (France) | 351,000 |
+| 77 | Republic of the Congo | 342,000 |
+| 78 | Finland | 338,145 |
+| 79 | Vietnam | 331,340 |
+| 80 | Malaysia | 330,621 |
+| 81 | Norway (mainland) | 323,802 |
+| 82 | Ivory Coast | 322,462 |
+| 83 | Poland | 312,685 |
+| 84 | Oman | 309,500 |
+| 85 | Italy | 302,068 |
+| 86 | Philippines | 300,000 |
+| 87 | Ecuador | 283,561 |
+| 88 | Burkina Faso | 274,200 |
+| 89 | New Zealand | 268,838 |
+| 90 | Gabon | 267,668 |
+| 91 | Western Sahara (disputed) | 266,000 |
+| 92 | Guinea | 245,857 |
+| 93 | United Kingdom | 244,376 |
+| 94 | Uganda | 241,550 |
+| 95 | Ghana | 238,537 |
+| 96 | Romania | 238,398 |
+| 97 | Laos | 236,800 |
+| 98 | Guyana | 214,969 |
+| 99 | Belarus | 207,600 |
+| 100 | Kyrgyzstan | 199,949 |
+| 101 | Senegal | 196,712 |
+| 102 | Syria | 185,180 |
+| 103 | Cambodia | 181,035 |
+| 104 | Somaliland | 177,000 |
+| 105 | Uruguay | 176,215 |
+| 106 | Suriname | 163,820 |
+| 107 | Tunisia | 163,610 |
+| 108 | Bangladesh | 148,460 |
+| 109 | Nepal | 147,181 |
+| 110 | Tajikistan | 144,100 |
+| 111 | England | 132,932 |
+| 112 | Greece | 131,957 |
+| 113 | Nicaragua | 130,373 |
+| 114 | North Korea | 120,538 |
+| 115 | Malawi | 118,484 |
+| 116 | Eritrea | 117,600 |
+| 117 | Benin | 114,763 |
+| 118 | Honduras | 112,492 |
+| 119 | Liberia | 111,369 |
+| 120 | Bulgaria | 110,879 |
+| 121 | Cuba | 109,884 |
+| 122 | Guatemala | 108,889 |
+| 123 | Iceland | 103,000 |
+| 124 | South Korea | 100,432 |
+| 125 | Hungary | 93,025 |
+| 126 | Portugal | 92,090 |
+| 127 | Jordan | 89,318 |
+| 128 | Serbia | 88,499 |
+| 129 | Azerbaijan | 86,600 |
+| 130 | Austria | 83,878 |
+| 131 | United Arab Emirates | 83,600 |
+| 132 | Scotland | 80,231 |
+| 133 | Czech Republic | 78,871 |
+| 134 | Panama | 75,320 |
+| 135 | Sierra Leone | 72,300 |
+| 136 | Ireland | 70,273 |
+| 137 | Georgia | 69,700 |
+| 138 | Sri Lanka | 67,240 |
+| 139 | Lithuania | 65,286 |
+| 140 | Latvia | 64,594 |
+| 141 | Svalbard (Norway) | 62,045 |
+| 142 | Togo | 56,785 |
+| 143 | Croatia | 56,594 |
+| 144 | Bosnia and Herzegovina | 51,209 |
+| 145 | Costa Rica | 51,180 |
+| 146 | Slovakia | 49,035 |
+| 147 | Dominican Republic | 48,670 |
+| 148 | Estonia | 45,339 |
+| 149 | Denmark | 42,947 |
+| 150 | Netherlands | 41,865 |
+| 151 | Switzerland | 41,291 |
+| 152 | Bhutan | 38,394 |
+| 153 | Guinea-Bissau | 36,125 |
+| 154 | Taiwan | 35,980 |
+| 155 | Moldova | 33,847 |
+| 156 | Belgium | 30,528 |
+| 157 | Lesotho | 30,355 |
+| 158 | Armenia | 29,743 |
+| 159 | Solomon Islands | 28,896 |
+| 160 | Albania | 28,748 |
+| 161 | Equatorial Guinea | 28,051 |
+| 162 | Burundi | 27,834 |
+| 163 | Haiti | 27,750 |
+| 164 | Rwanda | 26,338 |
+| 165 | North Macedonia | 25,713 |
+| 166 | Djibouti | 23,200 |
+| 167 | Belize | 22,965 |
+| 168 | Israel | 21,937 |
+| 169 | Wales | 21,218 |
+| 170 | El Salvador | 21,041 |
+| 171 | Slovenia | 20,273 |
+| 172 | New Caledonia (France) | 18,575 |
+| 173 | Fiji | 18,272 |
+| 174 | Kuwait | 17,818 |
+| 175 | Eswatini | 17,363 |
+| 176 | Timor-Leste | 14,874 |
+| 177 | Northern Ireland | 14,330 |
+| 178 | Montenegro | 13,888 |
+| 179 | Bahamas | 13,880 |
+| 180 | Vanuatu | 12,189 |
+| 181 | Falkland Islands (UK) | 12,173 |
+| 182 | Qatar | 11,586 |
+| 183 | The Gambia | 11,295 |
+| 184 | Jamaica | 10,991 |
+| 185 | Kosovo | 10,887 |
+| 186 | Lebanon | 10,452 |
+| 187 | Cyprus | 9,251 |
+| 188 | Puerto Rico (US) | 9,100 |
+| 189 | Abkhazia | 8,665 |
+| 190 | French Southern Territories (France) | 7,747 |
+| 191 | Palestine | 6,020 |
+| 192 | Brunei | 5,765 |
+| 193 | Trinidad and Tobago | 5,127 |
+| 194 | French Polynesia (France) | 4,167 |
+| 195 | Transnistria | 4,163 |
+| 196 | Cape Verde | 4,033 |
+| 197 | South Georgia and the South Sandwich Islands (UK) | 3,903 |
+| 198 | South Ossetia | 3,900 |
+| 199 | Northern Cyprus | 3,355 |
+| 200 | Samoa | 2,842 |
+| 201 | Luxembourg | 2,586 |
+| 202 | Mauritius | 2,096 |
+| 203 | Comoros | 1,861 |
+| 204 | Åland (Finland) | 1,581 |
+| 205 | Faroe Islands (Denmark) | 1,393 |
+| 206 | Hong Kong (China) | 1,114 |
+| 207 | São Tomé and Príncipe | 964 |
+| 208 | Turks and Caicos Islands (UK) | 948 |
+| 209 | Kiribati | 811 |
+| 210 | Bahrain | 778 |
+| 211 | Dominica | 750 |
+| 212 | Tonga | 747 |
+| 213 | Singapore | 745 |
+| 214 | Micronesia | 702 |
+| 215 | Saint Lucia | 616 |
+| 216 | Isle of Man (UK) | 572 |
+| 217 | Guam (US) | 541 |
+| 218 | Andorra | 468 |
+| 219 | Palau | 459 |
+| 220 | Northern Mariana Islands (US) | 457 |
+| 221 | Seychelles | 457 |
+| 222 | Curaçao (Netherlands) | 444 |
+| 223 | Antigua and Barbuda | 442 |
+| 224 | Barbados | 431 |
+| 225 | Heard Island and McDonald Islands (Australia) | 412 |
+| 226 | Saint Helena, Ascension and Tristan da Cunha (UK) | 394 |
+| 227 | Jan Mayen (Norway) | 377 |
+| 228 | U.S. Virgin Islands (US) | 347 |
+| 229 | Grenada | 345 |
+| 230 | Malta | 315 |
+| 231 | Maldives | 300 |
+| 232 | Bonaire (Netherlands) | 288 |
+| 233 | Cayman Islands (UK) | 264 |
+| 234 | Saint Kitts and Nevis | 261 |
+| 235 | Niue | 260 |
+| 236 | Akrotiri and Dhekelia (UK) | 254 |
+| 237 | Saint Pierre and Miquelon (France) | 242 |
+| 238 | Cook Islands | 236 |
+| 239 | American Samoa (US) | 199 |
+| 240 | Marshall Islands | 181 |
+| 241 | Aruba (Netherlands) | 180 |
+| 242 | Easter Island (Chile) | 163 |
+| 243 | Liechtenstein | 160 |
+| 244 | Peter I Island (Norway) | 154 |
+| 245 | British Virgin Islands (UK) | 151 |
+| 246 | Wallis and Futuna (France) | 142 |
+| 247 | Christmas Island (Australia) | 135 |
+| 248 | Jersey (UK) | 116 |
+| 249 | Montserrat (UK) | 103 |
+| 250 | Anguilla (UK) | 91 |
+| 251 | Guernsey (UK) | 78 |
+| 252 | San Marino | 61 |
+| 253 | British Indian Ocean Territory (UK) | 60 |
+| 254 | Bermuda (UK) | 54 |
+| 255 | Saint Martin (France) | 53 |
+| 256 | Bouvet Island (Norway) | 49 |
+| 257 | Pitcairn Islands (UK) | 47 |
+| 258 | Norfolk Island (Australia) | 36 |
+| 259 | Sint Maarten (Netherlands) | 34 |
+| 260 | U.S. Minor Outlying Islands (US) | 34 |
+| 261 | Macau (China) | 33 |
+| 262 | Tuvalu | 26 |
+| 263 | Saint Barthélemy (France) | 22 |
+| 264 | Nauru | 21 |
+| 265 | Sint Eustatius (Netherlands) | 21 |
+| 266 | Cocos (Keeling) Islands (Australia) | 14 |
+| 267 | Saba (Netherlands) | 13 |
+| 268 | Tokelau (New Zealand) | 12 |
+| 269 | Gibraltar (UK) | 6.8 |
+| 270 | Clipperton Island (France) | 6.0 |
+| 271 | Ashmore and Cartier Islands (Australia) | 5.0 |
+| 272 | Coral Sea Islands (Australia) | 3.0 |
+| 273 | Spratly Islands (disputed) | 2.0 |
+| 274 | Monaco | 2.0 |
+| 275 | Vatican City | 0.44 |
 
 ## Bottom band
 
@@ -508,26 +1005,26 @@ _List of lakes by depth_
 
 | # | Name | Value |
 |---|---|---|
-| 1 | Lake Baikal | 1,642 |
-| 2 | Lake Tanganyika | 1,470 |
+| 1 | Baikal | 1,642 |
+| 2 | Tanganyika | 1,470 |
 | 3 | Caspian Sea | 1,025 |
-| 4 | Vostok† | ~900 |
-| 5 | Viedma† | ~900 |
-| 6 | O'Higgins–San Martín† | 799 |
-| 7 | Argentino† | 719 |
-| 8 | Lake Malawi | 706 |
-| 9 | Issyk-Kul | 668 |
-| 10 | Great Slave Lake | 614 |
-| 11 | Crater Lake | 594 |
-| 12 | Lake Matano | 590 |
-| 13 | General Carrera–Buenos Aires† | 586 |
+| 4 | Vostok | 900 |
+| 5 | Viedma | 900 |
+| 6 | O'Higgins-San Martín | 799 |
+| 7 | Argentino | 719 |
+| 8 | Malawi | 706 |
+| 9 | Issyk Kul | 668 |
+| 10 | Great Slave | 614 |
+| 11 | Crater | 594 |
+| 12 | Matano | 590 |
+| 13 | General Carrera-Buenos Aires | 586 |
 | 14 | Hornindalsvatnet | 514 |
-| 15 | Quesnel† | 511 |
-| 16 | Sarez† | 505 |
-| 17 | Lake Toba | 505 |
-| 18 | Lake Tahoe | 501 |
-| 19 | Salvatnet† | 482 |
-| 20 | Lake Kivu | 480 |
+| 15 | Quesnel | 511 |
+| 16 | Sarez | 505 |
+| 17 | Toba | 505 |
+| 18 | Tahoe | 501 |
+| 19 | Salvatnet | 482 |
+| 20 | Kivu | 480 |
 
 ### Highest Capital Cities (m)
 
@@ -556,31 +1053,9 @@ _List of capital cities by elevation_
 | 19 | Kathmandu | 1,400 |
 | 20 | Ulaanbaatar | 1,350 |
 
-### Most Visited Countries (million arrivals)
-
-_World Tourism rankings †_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | France | 102.0 |
-| 2 | Spain | 93.8 |
-| 3 | United States | 72.4 |
-| 4 | Türkiye | 60.6 |
-| 5 | Italy | 57.7 |
-| 6 | Mexico | 45.0 |
-| 7 | United Kingdom | 41.8 |
-| 8 | Germany | 37.5 |
-| 9 | Japan | 36.9 |
-| 10 | Greece | 36.0 |
-| 11 | Thailand† | 35.5 |
-| 12 | Austria† | 31.0 |
-| 13 | Hungary† | 23.5 |
-| 14 | Netherlands† | 21.0 |
-| 15 | Croatia† | 21.0 |
-
 ### Longest Coastlines (km)
 
-_Coastline †_
+_List of countries and dependencies by length of coastline_
 
 | # | Name | Value |
 |---|---|---|
@@ -604,20 +1079,6 @@ _Coastline †_
 | 18 | India | 17,181 |
 | 19 | Greece | 15,147 |
 | 20 | Myanmar | 14,708 |
-
-### Largest Religions (billions)
-
-_List of religious populations_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | Christianity | 2.27 |
-| 2 | Islam | 2.02 |
-| 3 | Unaffiliated (irreligion) | 1.91 |
-| 4 | Hinduism | 1.18 |
-| 5 | Buddhism | 0.32 |
-| 6 | Other religions | 0.17 |
-| 7 | Judaism | 0.01 |
 
 ### Highest Volcanoes (m)
 
@@ -699,72 +1160,6 @@ _List of longest caves_
 | 18 | Marosakabe cave system | 132 |
 | 19 | Réseau Félix Trombe | 127.6 |
 | 20 | Bullita Cave | 123 |
-
-### Largest Power Plants (MW)
-
-_List of largest power stations_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | Three Gorges | 22,500 |
-| 2 | Gonghe Talatan | 21,000 |
-| 3 | Ningdong | 18,000 |
-| 4 | Baihetan | 16,000 |
-| 5 | Itaipu | 14,000 |
-| 6 | Xiluodu | 13,860 |
-| 7 | Belo Monte | 11,233 |
-| 8 | Guri | 10,235 |
-| 9 | Wudongde | 10,200 |
-| 10 | Jebel Ali | 8,695 |
-| 11 | Tucuruí | 8,370 |
-| 12 | Jiuquan (Gansu) | 7,965 |
-| 13 | Xiangjiaba | 7,798 |
-| 14 | Robert-Bourassa | 7,722 |
-| 15 | Kori | 7,489 |
-| 16 | Hanul | 7,268 |
-| 17 | Grand Coulee | 6,809 |
-| 18 | Tuoketuo | 6,720 |
-| 19 | Bruce | 6,610 |
-| 20 | Longtan | 6,426 |
-
-### Largest Salt Flats (km²)
-
-_from memory †_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | Salar de Uyuni | 10,582 |
-| 2 | Lake Eyre | 9,500 |
-| 3 | Chott el Djerid | 5,000 |
-| 4 | Makgadikgadi | 4,500 |
-| 5 | Salar de Atacama | 3,000 |
-
-### Tallest Trees (m)
-
-_List of tallest trees_
-
-| # | Name | Value |
-|---|---|---|
-| 1 | Hyperion (Coast redwood) | 116.2 |
-| 2 | South Tibetan Cypress No. I | 102.3 |
-| 3 | Sitka spruce | 100.2 |
-| 4 | Coast Douglas-fir | 99.5 |
-| 5 | Menara (Yellow meranti) | 97.6 |
-| 6 | Giant sequoia | 96.4 |
-| 7 | Centurion (Mountain ash) | 96.0 |
-| 8 | Mother and Daughter (Southern blue gum) | 92.0 |
-| 9 | White Knight (Manna gum) | 91.3 |
-| 10 | Goat Marsh Giant (Noble fir) | 89.9 |
-| 11 | Dinizia excelsa | 88.5 |
-| 12 | Princess Picabella (Brown top stringbark) | 88.5 |
-| 13 | Alpine ash | 87.9 |
-| 14 | Pontianak Putih Cantik (Mengaris) | 85.8 |
-| 15 | Mountain grey gum | 85.0 |
-| 16 | Stewart Karri (Karri) | 85.0 |
-| 17 | Shorea argentifolia | 84.9 |
-| 18 | Shorea superba | 84.4 |
-| 19 | Shining gum | 84.3 |
-| 20 | Heaven Sword (Taiwania) | 84.1 |
 
 ### GDP, IMF 2026 (million US$)
 
@@ -875,3 +1270,34 @@ _Worldometer 2026_
 | 18 | Türkiye | 87,926,082 |
 | 19 | Germany | 83,644,258 |
 | 20 | Tanzania | 72,563,780 |
+
+## Source map (bottom left card)
+
+### Largest Countries by Area (km²)
+
+_List of countries and dependencies by area_
+
+| # | Name | Value |
+|---|---|---|
+| 1 | World | 510,072,000 |
+| 2 | Russia | 17,098,246 |
+| 3 | Canada | 9,984,670 |
+| 4 | China | 9,596,960 |
+| 5 | United States | 9,525,067 |
+| 6 | Brazil | 8,510,346 |
+| 7 | Australia | 7,741,220 |
+| 8 | India | 3,163,751 |
+| 9 | Argentina | 2,780,400 |
+| 10 | Kazakhstan | 2,724,910 |
+| 11 | Algeria | 2,381,741 |
+| 12 | Congo, D.R. | 2,344,858 |
+| 13 | Denmark + Greenland | 2,210,573 |
+| 14 | Saudi Arabia | 2,149,690 |
+| 15 | Mexico | 1,964,375 |
+| 16 | Indonesia | 1,904,569 |
+| 17 | Sudan | 1,861,484 |
+| 18 | Libya | 1,759,540 |
+| 19 | Iran | 1,648,195 |
+| 20 | Mongolia | 1,564,116 |
+| 21 | Peru | 1,285,216 |
+| 22 | Chad | 1,284,000 |
